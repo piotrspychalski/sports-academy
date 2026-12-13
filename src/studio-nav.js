@@ -4,7 +4,7 @@
 // Pasek chowa się po 2 s bez ruchu myszy i znika całkiem w trakcie nagrywania (html.recording).
 (() => {
   if (window.top !== window) return;   // szkic w ramce studia slajdów: bez paska
-  const LIVE = 'https://piotrspychalski.github.io/sports-academy/';
+  const LIVE = 'https://houseofebm.com/sports-academy/';
   const here = location.pathname, inSketch = /\/sketch\/[^/]*$/.test(here);
   const base = inSketch ? '../' : './';                       // katalog studia rycin
   const local = ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname);

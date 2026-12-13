@@ -1,6 +1,6 @@
 {
   "name": "sports-academy",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "private": true,
   "description": "Sports Academy — interactive schematic figures on endurance-sport physiology (House of EBM) by Piotr Spychalski, MD, PhD",
   "author": "Piotr Spychalski, MD, PhD",
@@ -9,5 +9,5 @@
     "test": "bash tests/uruchom_wszystkie.sh"
   },
   "license": "MIT",
-  "homepage": "https://piotrspychalski.github.io/sports-academy/"
+  "homepage": "https://houseofebm.com/sports-academy/"
 }

@@ -1,6 +1,6 @@
 # Sports Academy — kod źródłowy
 
-Autor: Piotr Spychalski, MD, PhD · wersja online: https://piotrspychalski.github.io/sports-academy/
+Autor: Piotr Spychalski, MD, PhD · wersja online: https://houseofebm.com/sports-academy/
 Bez zależności i frameworków: `node build.js` skleja pliki, testy to czysty Node.
 
 ## Widoki
@@ -43,8 +43,16 @@ Sekwencja slajdów: na scenie animacji spacja / → / pilot = następny slajd, p
 ## Bezpieczeństwo studia online
 
 `dist/studio/` leży pod jawnym adresem; strony studia i slajdów są zaszyfrowane hasłem z sekretu `STUDIO_PASSWORD`
+(od 0.13.0 sekret w repo `kursy`, które buduje i publikuje Akademię)
 (hasło w prywatnym `lab-tools/hoebm-academy/notes/studio-online.md`). Do 0.10.0 studio leżało pod tajną ścieżką (`STUDIO_PATH`),
 która trafiała do publicznego artefaktu GitHub Pages — dlatego zmiana modelu. Kopia szkicu dla ramki jest jawna (to publiczna treść), z `noindex`.
+
+## Publikacja (od 0.13.0)
+
+Akademia jest częścią strony houseofebm.com: workflow Pages w repo `piotrspychalski/kursy` pobiera to repo, uruchamia testy i
+`node build.js` (z `STUDIO_PASSWORD`) i kopiuje `dist/` do `dist/sports-academy/`. Push na main tutaj wywołuje tę przebudowę
+(`repository_dispatch`, sekret `KURSY_DISPATCH_TOKEN`). Własne Pages tego repo podają tylko `przekierowanie/` (index.html = 404.html):
+stare adresy piotrspychalski.pl/sports-academy/… przechodzą na tę samą ścieżkę pod houseofebm.com.
 
 ## Testy (`bash tests/uruchom_wszystkie.sh`, CI: `.github/workflows/pages.yml`)
 

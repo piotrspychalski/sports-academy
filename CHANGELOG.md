@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.0] — 2026-12-13 (przeniesienie pod houseofebm.com)
+
+### Zmienione
+- Adres: **https://houseofebm.com/sports-academy/** (wcześniej piotrspychalski.pl/sports-academy/). Akademię buduje i publikuje repo `kursy` (strona houseofebm.com); sekret `STUDIO_PASSWORD` przeniesiony tam.
+- Własne GitHub Pages repo publikują tylko przekierowanie (`przekierowanie/`), z zachowaniem ścieżki, zapytania i kotwicy.
+- Push na main wywołuje przebudowę houseofebm.com (`KURSY_DISPATCH_TOKEN`).
+- Adres w README, licencji treści, `docs/TECHNICAL.md`, `package.json` i pasku studia.
+
 ## [0.12.0] — 2026-11-06 (sprzątanie po scaleniach)
 
 ### Usunięte

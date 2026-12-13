@@ -1,7 +1,7 @@
 # Sports Academy: interactive schematic figures on endurance-sport physiology
 
 **Author:** Piotr Spychalski, MD, PhD — surgeon, clinical researcher and cyclist · House of EBM
-**Live:** https://piotrspychalski.github.io/sports-academy/
+**Live:** https://houseofebm.com/sports-academy/
 
 Sports Academy explains the physiology of endurance sport with one large interactive, schematic animation of the athlete's body (the "energy map"), in the evidence-based-medicine style of House of EBM. Pick a topic (fuel and energy; gut, liver and glycogen; thresholds and limits; altitude; heat and hydration; training, recovery and more) and an organ, then move the sliders: intensity, time, carbohydrate intake, glycogen, altitude, the athlete. Each topic has a short text and its sources.
 
