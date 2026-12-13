@@ -50,8 +50,9 @@ która trafiała do publicznego artefaktu GitHub Pages — dlatego zmiana modelu
 ## Publikacja (od 0.13.0)
 
 Akademia jest częścią strony houseofebm.com: workflow Pages w repo `piotrspychalski/kursy` pobiera to repo, uruchamia testy i
-`node build.js` (z `STUDIO_PASSWORD`) i kopiuje `dist/` do `dist/sports-academy/`. Push na main tutaj wywołuje tę przebudowę
-(`repository_dispatch`, sekret `KURSY_DISPATCH_TOKEN`). Własne Pages tego repo podają tylko `przekierowanie/` (index.html = 404.html):
+`node build.js` (z `STUDIO_PASSWORD`) i kopiuje `dist/` do `dist/sports-academy/`. Push na main tutaj NIE przebudowuje strony
+sam (decyzja Piotra 13.12.2026: bez tokenu `KURSY_DISPATCH_TOKEN`). Po każdym pushu na main trzeba uruchomić przebudowę:
+`gh workflow run pages.yml -R piotrspychalski/kursy`, a potem sprawdzić https://houseofebm.com/sports-academy/. Własne Pages tego repo podają tylko `przekierowanie/` (index.html = 404.html):
 stare adresy piotrspychalski.pl/sports-academy/… przechodzą na tę samą ścieżkę pod houseofebm.com.
 
 ## Testy (`bash tests/uruchom_wszystkie.sh`, CI: `.github/workflows/pages.yml`)

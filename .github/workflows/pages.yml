@@ -1,8 +1,8 @@
 # Sports Academy: testy przy każdej zmianie. Od 0.13.0 Akademię publikuje repo piotrspychalski/kursy pod
 # https://houseofebm.com/sports-academy/ (pobiera to repo, buduje je i kopiuje dist/ do swojej strony; tam też sekret STUDIO_PASSWORD).
 # Własne GitHub Pages tego repo (piotrspychalski.pl/sports-academy/) podają już tylko przekierowanie (przekierowanie/).
-# Po pushu na main wywołujemy przebudowę kursy (repository_dispatch); sekret KURSY_DISPATCH_TOKEN: fine-grained,
-# tylko repo kursy, uprawnienie Contents: Read and write. Bez sekretu przebudowę kursy uruchamia się ręcznie (workflow_dispatch).
+# Przebudowę kursy po pushu uruchamia się ręcznie: gh workflow run pages.yml -R piotrspychalski/kursy (decyzja 13.12.2026).
+# Opcjonalnie automatycznie: sekret KURSY_DISPATCH_TOKEN (fine-grained, tylko repo kursy, Contents: Read and write).
 name: Sports Academy — testy, przekierowanie, przebudowa houseofebm.com
 on:
   push: { branches: [main] }
