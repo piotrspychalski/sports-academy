@@ -119,6 +119,8 @@ header h1 { font: 800 21px/1.15 var(--display); color: var(--ink); margin: 0; le
 .legend i { display: inline-block; width: 18px; height: 0; border-top: 3px solid var(--ink); }
 .foot { display: flex; gap: 18px; align-items: baseline; padding: 4px 18px; border-top: 1px solid var(--hair); font-size: 12px; color: var(--grey, #6e6585); }
 .foot .linkbtn { font-size: 12px; }
+.foot .xlink { margin-left: auto; }
+.xlink a { color: inherit; }
 #srcDlg { max-width: min(760px, 92vw); max-height: 82dvh; border: 0; border-top: 3px solid var(--ink); padding: 14px 20px 18px; background: var(--paper); color: var(--ink-2); font-size: 12.5px; box-shadow: 0 10px 40px rgba(56,48,95,.25); }
 #srcDlg::backdrop { background: rgba(27,89,150,.18); }
 #srcDlg .dlghead { display: flex; justify-content: space-between; align-items: baseline; position: sticky; top: -14px; background: var(--paper); padding: 4px 0; }
@@ -298,8 +300,8 @@ header h1 { font: 800 21px/1.15 var(--display); color: var(--ink); margin: 0; le
   </section>
   <section class="pane settings" id="paneSettings"><div class="sheethead"><span>Intake and athlete</span><button class="close" type="button" data-close aria-label="Close">×</button></div><div id="settingsSlot"></div></section>
 </div>
-<footer class="foot"><button type="button" class="linkbtn" id="srcOpen">Sources, and what is illustrative</button><span>Education, not medical advice.</span></footer>
-<dialog id="srcDlg" aria-labelledby="srcTitle"><div class="dlghead"><h2 id="srcTitle">Sources, and what is illustrative</h2><button type="button" class="close" id="srcClose" aria-label="Close">×</button></div><p>Schematic, not to scale. Curve shapes are illustrative; the model uses the sourced values listed here. The last item lists what has no source yet. VT1 and RCP are placed at LT1 and OBLA, and FTP at OBLA. Education, not medical advice.</p><ul id="srcList"></ul></dialog>
+<footer class="foot"><button type="button" class="linkbtn" id="srcOpen">Sources, and what is illustrative</button><span>Education, not medical advice.</span><span class="xlink">By the same author: <a href="https://piotrspychalski.pl/surgitome/?ref=sports-academy" target="_blank" rel="noopener">SURGITOME, interactive 3D atlas of postoperative GI anatomy</a></span></footer>
+<dialog id="srcDlg" aria-labelledby="srcTitle"><div class="dlghead"><h2 id="srcTitle">Sources, and what is illustrative</h2><button type="button" class="close" id="srcClose" aria-label="Close">×</button></div><p>Schematic, not to scale. Curve shapes are illustrative; the model uses the sourced values listed here. The last item lists what has no source yet. VT1 and RCP are placed at LT1 and OBLA, and FTP at OBLA. Education, not medical advice.</p><ul id="srcList"></ul><p class="xlink">By the same author: <a href="https://piotrspychalski.pl/surgitome/?ref=sports-academy" target="_blank" rel="noopener">SURGITOME</a>, an interactive 3D atlas of postoperative gastrointestinal anatomy for students and physicians.</p></dialog>
 <nav class="dock" aria-label="Panels"><button type="button" data-open="paneTopic">Topic</button><button type="button" data-open="paneOrgan">Organ</button></nav><div id="scrim" data-close aria-hidden="true"></div>
 <div id="quick" role="dialog" aria-label="Quick setting"><label for="qIn"></label><input id="qIn" type="range"><output id="qOut"></output></div>
 
