@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.0] — 2026-12-15 (samouczki z narracją)
+
+### Dodane
+- Samouczek z narracją dla każdego z 19 tematów: przycisk z głośnikiem w nagłówku tematu, kroki ustawiają szkic, ramka podświetla wykres, odczyty albo sekcję „więcej”, pasek u dołu ma tekst kroku i przyciski ‹ ❚❚ › ×. Po zamknięciu wracają ustawienia widza; dotknięcie szkicu albo zmiana tematu przerywa samouczek.
+- Nagrania EN klonem głosu autora (ElevenLabs, eleven_v4), 95 kroków. Wersja PL: ten sam głos EN z polskim tekstem na pasku. Informacja o klonie głosu w oknie Źródeł.
+- `data/tours/*.json`, `tools/tours.js` (walidacja), `tools/tours_tts.py` (tekst do nagrania), `tools/tours_tnij.py` (cięcie na kroki po czasach słów), `tests/samouczki.js`.
+- Dla rolek: `?tour=<id>&step=<n>`, `HoEBMSketch.tour`, `postMessage({hoebm:'tour'})` i krótkie `napis` w każdym kroku.
+
 ## [0.15.3] — 2026-12-14 (napisy nie nachodzą na siebie)
 
 ### Poprawione

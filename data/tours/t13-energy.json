@@ -1,0 +1,100 @@
+{
+ "id": "t13-energy",
+ "topic": "1.3",
+ "organ": "muscle",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Carbohydrate is the fuel that runs out.",
+    "pl": "Węglowodany to paliwo, które się kończy."
+   },
+   "napis": {
+    "en": "Carbohydrate is the fuel that runs out",
+    "pl": "Węglowodany to paliwo, które się kończy"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "The body stores about 500 grams of glycogen, roughly 2,000 kcal. About 400 grams sit in muscle and 100 in the liver.",
+    "pl": "Organizm magazynuje około 500 g glikogenu, czyli mniej więcej 2000 kcal. Około 400 g jest w mięśniach, 100 g w wątrobie."
+   },
+   "napis": {
+    "en": "Glycogen: about 500 g, roughly 2,000 kcal",
+    "pl": "Glikogen: około 500 g, mniej więcej 2000 kcal"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Fat is on a different scale: about 100,000 kcal in adipose tissue.",
+    "pl": "Tłuszcz to inna skala: około 100 000 kcal w tkance tłuszczowej."
+   },
+   "napis": {
+    "en": "Fat: about 100,000 kcal",
+    "pl": "Tłuszcz: około 100 000 kcal"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 85
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Hard exercise burns mostly carbohydrate. At a faster pace, use per hour rises and the glycogen lasts a shorter time.",
+    "pl": "Ciężki wysiłek spala głównie węglowodany. Przy szybszym tempie zużycie na godzinę rośnie, a glikogenu starcza na krócej."
+   },
+   "napis": {
+    "en": "Faster pace, carbohydrate runs out sooner: {#tteOut}",
+    "pl": "Szybciej, węglowodany kończą się wcześniej: {#tteOut}"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, in a long race you run out of carbohydrate, never of fat.",
+    "pl": "Tak więc w długim wyścigu kończą się węglowodany, nigdy tłuszcz."
+   },
+   "napis": {
+    "en": "So: you run out of carbohydrate, never of fat",
+    "pl": "Tak więc: kończą się węglowodany, nigdy tłuszcz"
+   }
+  }
+ ]
+}

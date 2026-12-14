@@ -1,0 +1,97 @@
+{
+ "id": "t15-pcr",
+ "topic": "1.5",
+ "organ": "mito",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Phosphocreatine is the muscle's instant ATP reserve. It remakes ATP within seconds, but the store is small.",
+    "pl": "Fosfokreatyna to natychmiastowa rezerwa ATP w mięśniu. Odtwarza ATP w ciągu sekund, ale zapas jest mały."
+   },
+   "napis": {
+    "en": "Phosphocreatine: instant ATP, small store",
+    "pl": "Fosfokreatyna: ATP od ręki, mały zapas"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "After a 30-second sprint only 17% is left.",
+    "pl": "Po 30-sekundowym sprincie zostaje tylko 17%."
+   },
+   "napis": {
+    "en": "After a 30-s sprint: 17% left",
+    "pl": "Po 30-s sprincie: zostaje 17%"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Refilling needs oxygen and takes minutes: a fast phase with a half-time of about 21 seconds, then a slow one.",
+    "pl": "Odbudowa wymaga tlenu i trwa minuty: szybka faza z półokresem około 21 s, potem wolna."
+   },
+   "napis": {
+    "en": "Refilling needs oxygen: half-time ≈21 s, then slow",
+    "pl": "Odbudowa wymaga tlenu: półokres ≈21 s, potem wolno"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Study by Bogdanis and colleagues, 1996: after almost 4 minutes of rest phosphocreatine was back to 79%. How much had refilled predicted how much sprint power came back.",
+    "pl": "Badanie Bogdanisa i wsp. (1996): po prawie 4 minutach odpoczynku fosfokreatyna wróciła do 79%. Stopień odbudowy przewidywał, ile mocy sprintu wróciło."
+   },
+   "napis": {
+    "en": "Bogdanis 1996: 79% back after 3.8 min of rest",
+    "pl": "Bogdanis 1996: 79% po 3,8 min odpoczynku"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 3
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "So, rest between sprints matters. Creatine supplements raise the store by about 20 to 40%.",
+    "pl": "Tak więc liczy się odpoczynek między sprintami. Suplementacja kreatyny powiększa zapas o około 20–40%."
+   },
+   "napis": {
+    "en": "So: rest between sprints; creatine +20–40%",
+    "pl": "Tak więc: odpoczynek między sprintami; kreatyna +20–40%"
+   }
+  }
+ ]
+}

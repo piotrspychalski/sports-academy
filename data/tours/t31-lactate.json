@@ -1,0 +1,101 @@
+{
+ "id": "t31-lactate",
+ "topic": "3.1",
+ "organ": "blood",
+ "base": {
+  "intensity": 40
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Lactate is made all the time, even at rest. It is a fuel, not waste: the heart and oxidative fibers burn it, and the liver turns it back into glucose.",
+    "pl": "Mleczan powstaje cały czas, także w spoczynku. To paliwo, nie odpad: spala go serce i włókna tlenowe, a wątroba przerabia go z powrotem na glukozę."
+   },
+   "napis": {
+    "en": "Lactate is a fuel, made all the time",
+    "pl": "Mleczan to paliwo, powstaje cały czas"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Blood lactate rises only when production outruns clearance.",
+    "pl": "Mleczan we krwi rośnie dopiero wtedy, gdy produkcja wyprzedza usuwanie."
+   },
+   "napis": {
+    "en": "Blood lactate rises only when production outruns clearance",
+    "pl": "Mleczan rośnie, gdy produkcja wyprzedza usuwanie"
+   }
+  },
+  {
+   "set": {
+    "intensity": 61,
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "LT1, the lactate threshold: the intensity at which blood lactate begins to rise above baseline.",
+    "pl": "LT1 – próg mleczanowy: intensywność, przy której mleczan we krwi zaczyna rosnąć ponad wartość wyjściową."
+   },
+   "napis": {
+    "en": "LT1 - lactate starts to rise above baseline",
+    "pl": "LT1 – mleczan zaczyna rosnąć ponad wyjściowy"
+   }
+  },
+  {
+   "set": {
+    "intensity": 75,
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "OBLA: the intensity at which blood lactate reaches a fixed 4 mmol per liter.",
+    "pl": "OBLA – intensywność, przy której mleczan we krwi osiąga stałe 4 mmol/l."
+   },
+   "napis": {
+    "en": "OBLA - blood lactate reaches 4 mmol/L",
+    "pl": "OBLA – mleczan osiąga 4 mmol/l"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, LT1 and OBLA are the points used to set training zones.",
+    "pl": "Tak więc LT1 i OBLA to punkty, od których wyznacza się strefy treningowe."
+   },
+   "napis": {
+    "en": "So: LT1 and OBLA set the training zones",
+    "pl": "Tak więc: LT1 i OBLA wyznaczają strefy treningowe"
+   }
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "t51-training",
+ "topic": "5.1",
+ "organ": "muscle",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Endurance training adds mitochondria and capillaries to the working muscle.",
+    "pl": "Trening wytrzymałościowy dokłada pracującemu mięśniowi mitochondriów i naczyń włosowatych."
+   },
+   "napis": {
+    "en": "Training adds mitochondria and capillaries",
+    "pl": "Trening dokłada mitochondriów i naczyń włosowatych"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Study by Hurley and colleagues, 1986: at the same workload, after 12 weeks of training fat supplied 57% of the energy instead of 35%.",
+    "pl": "Badanie Hurleya i wsp. (1986): przy tym samym obciążeniu po 12 tygodniach treningu tłuszcz dał 57% energii zamiast 35%."
+   },
+   "napis": {
+    "en": "Hurley 1986: fat 35% → 57% after 12 weeks",
+    "pl": "Hurley 1986: tłuszcz 35% → 57% po 12 tygodniach"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Muscle glycogen use fell by 41%, and lactate begins to rise at a higher share of VO₂max.",
+    "pl": "Zużycie glikogenu mięśniowego spadło o 41%, a mleczan zaczyna rosnąć przy wyższym odsetku VO₂max."
+   },
+   "napis": {
+    "en": "Glycogen use −41%; lactate rises later",
+    "pl": "Zużycie glikogenu −41%; mleczan rośnie później"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "VO₂max itself rises mainly through the blood and heart: more plasma and red cells, and a higher peak cardiac output.",
+    "pl": "Samo VO₂max rośnie głównie dzięki krwi i sercu: więcej osocza i krwinek czerwonych, większy szczytowy rzut serca."
+   },
+   "napis": {
+    "en": "VO₂max rises through blood and heart",
+    "pl": "VO₂max rośnie dzięki krwi i sercu"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "After stopping, VO₂max fell 7% in 3 weeks. The capillaries stayed.",
+    "pl": "Po przerwie w treningu VO₂max spadło o 7% w 3 tygodnie. Naczynia włosowate zostały."
+   },
+   "napis": {
+    "en": "Stopping: VO₂max −7% in 3 weeks",
+    "pl": "Przerwa: VO₂max −7% w 3 tygodnie"
+   }
+  }
+ ]
+}

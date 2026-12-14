@@ -1,0 +1,98 @@
+{
+ "id": "t11-vo2",
+ "topic": "1.1",
+ "organ": "blood",
+ "base": {
+  "intensity": 50
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "VO₂ is the oxygen the body takes up. It rises in a straight line with pace, up to VO₂max.",
+    "pl": "VO₂ to tlen, który pobiera organizm. Rośnie liniowo z tempem, aż do VO₂max."
+   },
+   "napis": {
+    "en": "VO₂ rises with pace, up to VO₂max",
+    "pl": "VO₂ rośnie z tempem, aż do VO₂max"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 75
+   },
+   "focus": [
+    "#intSub"
+   ],
+   "tekst": {
+    "en": "The sketch sets intensity as a share of VO₂max. The slider also shows it as a share of FTP and of maximal heart rate.",
+    "pl": "Szkic ustawia intensywność jako odsetek VO₂max. Suwak pokazuje ją też jako odsetek FTP i tętna maksymalnego."
+   },
+   "napis": {
+    "en": "The same pace: {#intSub}",
+    "pl": "To samo tempo: {#intSub}"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Each liter of oxygen releases about 5 kcal, so VO₂ is also the rate of energy use.",
+    "pl": "Każdy litr tlenu uwalnia około 5 kcal, więc VO₂ to zarazem tempo zużycia energii."
+   },
+   "napis": {
+    "en": "1 L of O₂ ≈ 5 kcal: VO₂ is also energy use",
+    "pl": "1 l tlenu ≈ 5 kcal: VO₂ to też zużycie energii"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "A fitter athlete has a higher VO₂max, so the same pace is a smaller share of it. Less carbohydrate is burned, and more blood is left for the gut.",
+    "pl": "Lepiej wytrenowany sportowiec ma wyższe VO₂max, więc to samo tempo jest mniejszą jego częścią. Spala mniej węglowodanów, a jelitu zostaje więcej krwi."
+   },
+   "napis": {
+    "en": "Higher VO₂max: the same pace is a smaller share",
+    "pl": "Wyższe VO₂max: to samo tempo to mniejszy odsetek"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "VO₂max rises with training mainly through a larger maximal cardiac output.",
+    "pl": "VO₂max rośnie z treningiem głównie dzięki większemu maksymalnemu rzutowi serca."
+   },
+   "napis": {
+    "en": "Training raises VO₂max mainly through the heart",
+    "pl": "Trening podnosi VO₂max głównie dzięki sercu"
+   }
+  }
+ ]
+}
