@@ -16,11 +16,11 @@ function lock(html, password, title = 'Studio', favicon = '') {
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><title>${title}</title>${favicon ? `<link rel="icon" type="image/svg+xml" href="${favicon}">` : ''}
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F2F0F1;color:#1B5996;font:15px/1.5 "IBM Plex Mono",ui-monospace,monospace}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F2F0F1;color:#2A568E;font:15px/1.5 "IBM Plex Mono",ui-monospace,monospace}
 form{display:grid;gap:10px;width:min(320px,90vw)} b{font-weight:600;letter-spacing:.08em}
-input[type=password]{font:inherit;padding:10px 12px;border:1.5px solid #1B5996;background:#fff;color:#1B5996}
-button{font:inherit;font-weight:600;padding:10px;border:0;background:#1B5996;color:#F2F0F1;cursor:pointer}
-label{font-size:13px;color:#38305F} #e{color:#C2185B;min-height:1.5em;font-size:13px}
+input[type=password]{font:inherit;padding:10px 12px;border:1.5px solid #2A568E;background:#fff;color:#2A568E}
+button{font:inherit;font-weight:600;padding:10px;border:0;background:#2A568E;color:#F2F0F1;cursor:pointer}
+label{font-size:13px;color:#1B1F30} #e{color:#B72446;min-height:1.5em;font-size:13px}
 </style></head><body>
 <form id="f"><b>SPORTS ACADEMY · STUDIO</b>
 <input type="password" id="p" autocomplete="current-password" placeholder="hasło" aria-label="Hasło" autofocus>

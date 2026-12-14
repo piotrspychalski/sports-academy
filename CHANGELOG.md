@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.14.0] — 2026-12-14 (paleta A Sports Academy)
+
+### Zmienione
+- Kolory całej Akademii (mapa, studio, pasek studia, slajdy, strona hasła) z palety A: granat `#1B1F30`, niebieski `#7FA7D9`, róż `#D9C0CF`, malina `#E0607E`. Tło `#F2F0F1` i róż bez zmian.
+- Do tekstu i cienkich linii na jasnym tle ciemniejsze odcienie tych samych barw: niebieski `#2A568E` (6,6:1, zamiast `#1B5996`), malina `#B72446` (5,5:1, zamiast `#C2185B`); tekst główny `#1B1F30` (14,4:1, zamiast `#38305F`); przypisy `#63687E` (4,9:1, zamiast `#6E6585`).
+- Duże wypełnienia krwi (serce, słupek VO₂, paski rzutu serca i mleczanu, pasy przepływu) w malinie `#E0607E` (3,0:1, próg dla grafiki).
+- Logo w nagłówku: sygnet w strefach palety A z profilem trasy; favicon: sygnet w strefach na granatowym kaflu (jak awatar @house_of_ebm_sports).
+- Liczby i treść rycin bez zmian.
+
 ## [0.13.1] — 2026-12-14 (audyt strony, NADZÓR)
 
 ### Dodane
