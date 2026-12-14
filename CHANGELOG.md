@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.15.3] — 2026-12-14 (napisy nie nachodzą na siebie)
+
+### Poprawione
+- Plakietka wysokości na mapie w trzech wierszach (wysokość, spadek VO₂max, SpO₂). Jeden długi wiersz „5000 m · VO₂max −30%” wchodził na głowę sylwetki.
+- Wykres 1.1: ostatnia kolumna tabeli pod osią („max” w wierszu % HRmax) nie jest już ucinana przy prawej krawędzi.
+- Płuca (szczegół): podpis „CO₂” nad strzałką, jak „O₂”; wcześniej wchodził na „PaCO₂ (rest)”.
+- Wykres acetazolamidu: podpis „drug: +… on day 0” przy 5000 m nie zjeżdża na liczby osi.
+
 ## [0.15.2] — 2026-12-14 (wersja PL: te same szerokości co EN)
 
 ### Zmienione
