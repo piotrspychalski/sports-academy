@@ -32,6 +32,7 @@ pub = must(pub, /<title>[^<]*<\/title>/, () => `<title>Sports Academy · House o
 <meta name="description" content="${OPIS}">
 <link rel="canonical" href="${URL_PUB}">
 <link rel="alternate" hreflang="en" href="${URL_PUB}">
+<link rel="alternate" hreflang="pl" href="${URL_PUB}?lang=pl">
 <link rel="alternate" hreflang="x-default" href="${URL_PUB}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="House of EBM">

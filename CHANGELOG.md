@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.15.0] — 2026-12-14 (wersja polska)
+
+### Dodane
+- Przełącznik PL / EN w nagłówku Akademii. Wybór zapamiętany pod kluczem `hoebm-lang` (ten sam co na houseofebm.com); bez wyboru — język przeglądarki; `?lang=pl` otwiera wersję polską (w `build.js` `hreflang="pl"`).
+- Słownik `const PL` (815 haseł: tematy, panele narządów, odczyty, alerty, ryciny, wykresy, lista źródeł) w układzie SURGITOME: tłumaczone są gotowe teksty strony, kod mapy zostaje po angielsku. Liczby w kluczach to `#` i przechodzą do tłumaczenia same, w polskim zapisie, więc tłumaczenie nie zmienia żadnej wartości.
+- `tools/slownik_dopisz.js` (z SURGITOME, kierunek EN → PL), `tools/zbierz_teksty.py` (Chrome: teksty bez tłumaczenia), test `tests/jezyk.js` (składnia słownika, liczba miejsc na liczby, brak własnych liczb w tłumaczeniu).
+
+### Bez zmian
+- Ramka studia i slajdy (`#s=`) zawsze po angielsku. Hasło marki „Sports made clear” i cytowania (autor, rok) bez tłumaczenia.
 ## [0.14.1] — 2026-12-14 (linki do House of EBM i autora)
 
 ### Zmienione
