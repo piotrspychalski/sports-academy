@@ -1038,7 +1038,8 @@ const foodLab2 = tx(gFood, '', 470, 72, { it: true, size: 13 });
 // Plakietka wysokości na mapie (widać od razu, że suwak działa)
 const gAlt = el('g', {}, gOrg);
 el('path', { d: 'M84,70 L106,36 L118,52 L126,42 L146,70 Z', fill: C.marker, stroke: C.ink, 'stroke-width': 1.5 }, gAlt);
-const altLab = tx(gAlt, '', 154, 50, { size: 15, w: 600, fill: C.ink }), altLab2 = tx(gAlt, '', 154, 68, { it: true, size: 12.5, fill: C.blood });
+// trzy krótkie wiersze: jeden długi („5000 m · VO₂max −30%”) wchodził na głowę sylwetki (głowa od x ≈ 319)
+const altLab = tx(gAlt, '', 154, 50, { size: 15, w: 600, fill: C.ink }), altLabV = tx(gAlt, '', 154, 66, { size: 12.5, fill: C.ink }), altLab2 = tx(gAlt, '', 154, 82, { it: true, size: 12.5, fill: C.blood });
 // Etykiety z odnośnikami (styl ryciny)
 const lead = (s, x, y, tx2, ty2, anchor) => { el('path', { d: `M${x + (anchor === 'end' ? 4 : -4)},${y - 4} L${tx2},${ty2}`, stroke: C.grey, 'stroke-width': 0.8, fill: 'none' }, gLab); tx(gLab, s, x, y, { head: true, size: 14, fill: C.ink, anchor }); };
 lead('Lungs', 160, 190, 292, 196, 'end');
@@ -1237,7 +1238,7 @@ const DETAIL = {
     for (let i = 0; i < n; i++) { const t = (i + 0.5) / n, y = 30 + 220 * t, x = 226 - 22 * Math.sin(Math.PI * t);
       el('circle', { cx: x, cy: y, r: 6.5, fill: i < full ? C.blood : C.paper, stroke: C.blood, 'stroke-width': 1.5 }, p); }
     arrow(p, 176, 112, 202, 112, 1 + 4 * b.spo2 / 100, C.ink); tx(p, 'O₂', 180, 104, { size: 11, w: 600 });
-    arrow(p, 202, 158, 176, 158, 1 + 4 * ve, C.ink2); tx(p, 'CO₂', 178, 176, { size: 11, w: 600 });
+    arrow(p, 202, 158, 176, 158, 1 + 4 * ve, C.ink2); tx(p, 'CO₂', 180, 150, { size: 11, w: 600 });   // nad strzałką jak O₂ (pod nią wchodził na „PaCO₂ (rest)”)
     tx(p, `SpO₂ ≈ ${fmt(b.spo2)}%`, 262, 92, { size: 22, w: 700, fill: C.blood });
     tx(p, `now (at rest ≈ ${fmt(b.spo2Rest)}%)`, 262, 112, { size: 11 });
     tx(p, `Ventilation ≈ ${fmt(b.VE)} L/min`, 262, 150, { size: 14, w: 600, fill: C.ink });
@@ -1391,7 +1392,8 @@ const CHARTS = {
     ch.setAttribute('viewBox', `0 0 330 ${176 + 15 * (rows.length - 1)}`);
     rows.forEach(([lab, val], i) => {
       const y = 172 + 15 * i; tx(ch, lab, 0, y, { size: 9.5, it: true, fill: C.ink2 });
-      if (val) [25, 50, 75, 100, 125, 150].forEach(p => tx(ch, String(val(p)), a.X(PU(p)), y, { size: 10, anchor: 'middle' }));
+      // ostatnia kolumna przy prawej krawędzi: „max” był ucięty o 1–2 px, więc tekst przesuwa się do środka ryciny
+      if (val) [25, 50, 75, 100, 125, 150].forEach(p => { const t = tx(ch, String(val(p)), a.X(PU(p)), y, { size: 10, anchor: 'middle' }), b = t.getBBox(); if (b.width && b.x + b.width > 329) t.setAttribute('x', 329 - b.width / 2); });
     });
     // podpis kreski: VO₂, kcal/h i % FTP (na wysokości % FTP tutaj) w punkcie kursora albo bieżącej intensywności
     pmark(a, p => { const E = p === S.p ? cur.E : energy(p, clamp(1 - cur.gm / SIM.w0)), r = rows[1][1](p);
@@ -1536,7 +1538,7 @@ const CHARTS = {
     if (S.days > 0) vmark(a, Math.min(S.days, 10) / 10, S.days > 10 ? `day ${S.days}` : '');   // oś do 10 dni; dalej kreska na krawędzi z podpisem
     const d0 = breath(0, { alt: h, days: 0, acz: false }).spo2Rest, d7 = breath(0, { alt: h, days: 7, acz: false }).spo2Rest, z0 = breath(0, { alt: h, days: 0, acz: true }).spo2Rest;
     tx(ch, `day 0 → 7: +${Math.round(d7 - d0)} points`, a.X(0.98), a.Y(Y(d7)) + 16, { size: 10, it: true, anchor: 'end' });
-    tx(ch, `drug: +${Math.round(z0 - d0)} on day 0`, a.X(0.02) + 4, a.Y(Y(d0)) + 14, { size: 10, it: true, fill: C.blood });
+    tx(ch, `drug: +${Math.round(z0 - d0)} on day 0`, a.X(0.02) + 4, Math.min(a.Y(Y(d0)) + 14, a.Y0 - 4), { size: 10, it: true, fill: C.blood });   // nisko (5000 m) podpis zjeżdżał na liczby osi
     return [`Acclimatisation at ${h} m${S.alt < 3000 ? ' (below 3000 m the changes are small)' : ''}`, LEG([['no drug', C.ink], ['acetazolamide', C.blood, 1]])];
   },
   heat() {
@@ -1633,7 +1635,8 @@ function renderMap() {
   stomachPool.setAttribute('rx', 12 * clamp(un / 60)); stomachPool.setAttribute('ry', 8 * clamp(un / 60));
   foodFill.setAttribute('y', 90 - 30 * S.gph / 120); foodFill.setAttribute('height', 30 * S.gph / 120);
   gAlt.style.opacity = S.alt ? 1 : 0.35;
-  altLab.textContent = S.alt ? `${S.alt} m · VO₂max −${fmt(100 - 100 * VF(S.alt))}%` : 'sea level';
+  altLab.textContent = S.alt ? `${S.alt} m` : 'sea level';
+  altLabV.textContent = S.alt ? `VO₂max −${fmt(100 - 100 * VF(S.alt))}%` : '';
   altLab2.textContent = S.alt ? `SpO₂ ≈ ${fmt(BR.spo2Rest)}% at rest` : '';
   foodLab.textContent = S.gph ? `${S.gph} g/h` : 'no carbohydrate'; foodLab2.textContent = S.gph ? COMPNAME[S.comp] : '';
   document.querySelectorAll('.organ').forEach(g => g.classList.toggle('sel', g.dataset.organ === S.organ));
@@ -1804,7 +1807,7 @@ const quickOpen = (k, g) => {
   qIn.focus({ preventScroll: true });
 };
 qIn.addEventListener('input', () => { const src = $(QUICK[quick.dataset.k][0]); src.value = qIn.value; src.dispatchEvent(new Event('input', { bubbles: true })); quickSync(); });
-[[gFood, 'food', [424, 22, 150, 76]], [gAlt, 'alt', [80, 30, 190, 46]]].forEach(([g, k, [x, y, width, height]]) => {
+[[gFood, 'food', [424, 22, 150, 76]], [gAlt, 'alt', [80, 30, 190, 58]]].forEach(([g, k, [x, y, width, height]]) => {
   g.insertBefore(el('rect', { x, y, width, height, fill: 'transparent' }, g), g.firstChild);
   g.classList.add('quick'); g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', `Change ${QUICK[k][1].toLowerCase()}`);
   g.addEventListener('click', ev => { ev.stopPropagation(); quickOpen(k, g); });
