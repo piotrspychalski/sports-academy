@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.15.1] — 2026-12-14 (wersja PL: identyfikatory i nowe zdania)
+
+### Poprawione
+- Wersja PL: numery PMID (i inne liczby bez przecinka tysięcy w EN) nie dostają spacji tysięcy („PMID 17848938”, nie „17 848 938”). Separator tylko tam, gdzie EN miał przecinek tysięcy. Test w `tests/jezyk.js`.
+
+### Dodane
+- PL dla 8 zdań z PR #3 (kreatyna i kreatynina we krwi, cystatyna C, KDIGO, działania niepożądane acetazolamidu, Baker 2010, czas pracy glikolizy); 3 hasła po zmienionych zdaniach usunięte (słownik 820 haseł).
+
 ## [0.15.0] — 2026-12-14 (wersja polska)
 
 ### Dodane
