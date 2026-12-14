@@ -22,7 +22,7 @@ for (const m of html.matchAll(/color:\s*(#[0-9A-Fa-f]{6})/g)) if (ratio(m[1], '#
 const z = JSON.parse(fs.readFileSync(path.join(R, 'tests/zakazane.json'), 'utf8'));
 const text = html.replace(/<style[\s\S]*?<\/style>/g, '').replace(/data:[^"')\s]+/g, '');
 for (const b of z.brands) if (new RegExp(`\\b${b}\\b`).test(text)) errors.push(`nazwa handlowa: ${b}`);
-const dose = /\b\d+([.,]\d+)?\s?(mg|µg|mcg|IU)(\/kg)?\b(?!\s*(FFM|\/\s*min|per kg lean|per min))/;   // pomiar (mg/kg FFM/min) to nie dawka
+const dose = /\b\d+([.,]\d+)?\s?(mg|µg|mcg|IU)(\/kg)?\b(?!\s*(FFM|\/\s*min|\/\s*dL|per kg lean|per min))/;   // pomiar (mg/kg FFM/min) ani stężenie (mg/dL) to nie dawka
 const dm = text.match(dose); if (dm) errors.push(`dawka w treści: „${dm[0]}”`);
 // 3. Źródła i przejrzystość: okno źródeł i lista tego, co ilustracyjne
 if (!/Sources, and what is illustrative/.test(html)) errors.push('brak okna „Sources, and what is illustrative”');
