@@ -22,6 +22,14 @@ for (const [k, v] of Object.entries(PL)) {
   if (own) errors.push(`własna liczba w tłumaczeniu (${own[0]}): „${k.slice(0, 60)}”`);
 }
 console.log(`słownik PL: ${Object.keys(PL).length} haseł`);
+// Zapis liczb: separator tysięcy tylko dla liczb, które w EN miały przecinek tysięcy; PMID i inne identyfikatory bez spacji
+const fn = html.split('\n').find(l => l.startsWith('const plNum = '));
+if (!fn) errors.push('brak funkcji plNum');
+else {
+  const plNum = new Function(fn.replace('const plNum = ', 'return ').replace(/;\s*$/, ''))();
+  for (const [we, wy] of [['17848938', '17848938'], ['30496710', '30496710'], ['2026', '2026'], ['100,000', '100\u00a0000'], ['2,000', '2000'], ['0.5', '0,5'], ['12,345.6', '12\u00a0345,6'], ['05', '05']])
+    if (plNum(we) !== wy) errors.push(`plNum(${we}) = „${plNum(we)}”, oczekiwane „${wy}”`);
+}
 if (!/const KEY = 'hoebm-lang'/.test(html)) errors.push('przełącznik języka: brak klucza hoebm-lang');
 if (!/const FIXED = window\.parent !== window \|\| location\.hash\.startsWith\('#s='\)/.test(html)) errors.push('ramka studia i slajdy muszą zostać po angielsku (FIXED)');
 console.log('errors', JSON.stringify(errors));
