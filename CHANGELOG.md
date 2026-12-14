@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.13.1] — 2026-12-14 (audyt strony, NADZÓR)
+
+### Dodane
+- Strona publiczna: `description`, `canonical`, `hreflang` (en, x-default) i `og:*`; ukryty wizualnie `<h1>` dla czytników ekranu.
+- Stopka: linki do Polityki prywatności i Regulaminu houseofebm.com (PL).
+
+### Zmienione
+- Komentarz o wydajności ATP glikolizy (2 / 3 ATP) bez znacznika „do potwierdzenia”: sprawdzone w pełnym tekście Rowland 2026.
+
 ## [0.13.0] — 2026-12-13 (przeniesienie pod houseofebm.com)
 
 ### Zmienione
