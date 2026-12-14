@@ -8,6 +8,11 @@
 - `data/tours/*.json`, `tools/tours.js` (walidacja), `tools/tours_tts.py` (tekst do nagrania), `tools/tours_tnij.py` (cięcie na kroki po czasach słów), `tests/samouczki.js`.
 - Dla rolek: `?tour=<id>&step=<n>`, `HoEBMSketch.tour`, `postMessage({hoebm:'tour'})` i krótkie `napis` w każdym kroku.
 
+## [0.15.4] — 2026-12-15 (PL dla legendy 4.1 i plakietki wysokości)
+
+### Poprawione
+- Wersja PL: legenda wykresu 4.1 po zmianie dni lub z acetazolamidem była po angielsku („VO₂max on arrival”, „SpO₂, day …, acetazolamide”, „SpO₂ on arrival, no drug”, „VO₂max (% of sea level), day …”). Dodane tłumaczenia i wiersz „VO₂max −…%” nowej plakietki wysokości.
+
 ## [0.15.3] — 2026-12-14 (napisy nie nachodzą na siebie)
 
 ### Poprawione
