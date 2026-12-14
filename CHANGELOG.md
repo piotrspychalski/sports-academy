@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.15.4] — 2026-12-15 (PL dla legendy 4.1 i plakietki wysokości)
+
+### Poprawione
+- Wersja PL: legenda wykresu 4.1 po zmianie dni lub z acetazolamidem była po angielsku („VO₂max on arrival”, „SpO₂, day …, acetazolamide”, „SpO₂ on arrival, no drug”, „VO₂max (% of sea level), day …”). Dodane tłumaczenia i wiersz „VO₂max −…%” nowej plakietki wysokości.
+
 ## [0.15.3] — 2026-12-14 (napisy nie nachodzą na siebie)
 
 ### Poprawione
