@@ -26,7 +26,24 @@ const nav = read('src/studio-nav.js');   // pasek widoków prywatnych (tylko stu
 let pub = read('reference/energy-map.html');
 pub = pub.replace(/<link rel="icon"[^>]*>\n?/g, '');   // własna ikona szkicu = ściśnięty logotyp
 pub = must(pub, '<a class="brand" href="../"', '<a class="brand" href="./"', 'logo szkicu (href="../")');
-pub = must(pub, /<title>[^<]*<\/title>/, () => `<title>Sports Academy · House of EBM</title>\n<link rel="icon" type="image/svg+xml" href="${favicon}">`, '<title> szkicu');
+const URL_PUB = 'https://houseofebm.com/sports-academy/';
+const OPIS = 'Interactive schematic figure on endurance-sport physiology: fuel, glycogen, thresholds, altitude and heat. Every number on screen is tied to a cited source. By Piotr Spychalski, MD, PhD (House of EBM).';
+pub = must(pub, /<title>[^<]*<\/title>/, () => `<title>Sports Academy · House of EBM</title>
+<meta name="description" content="${OPIS}">
+<link rel="canonical" href="${URL_PUB}">
+<link rel="alternate" hreflang="en" href="${URL_PUB}">
+<link rel="alternate" hreflang="x-default" href="${URL_PUB}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="House of EBM">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="${URL_PUB}">
+<meta property="og:title" content="Sports Academy · House of EBM">
+<meta property="og:description" content="${OPIS}">
+<link rel="icon" type="image/svg+xml" href="${favicon}">`, '<title> szkicu');
+// Jeden <h1> dla czytników ekranu i wyszukiwarek (wizualnie nagłówek to logo)
+pub = must(pub, '<header class="top">', '<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">Sports Academy: interactive figure on endurance-sport physiology</h1>\n<header class="top">', '<header class="top">');
+// Stopka: dokumenty prawne serwisu houseofebm.com (po polsku)
+pub = must(pub, '</footer>', '<span class="xlink">House of EBM · <a href="https://houseofebm.com/prywatnosc/" hreflang="pl">Privacy policy (PL)</a> · <a href="https://houseofebm.com/regulamin/" hreflang="pl">Terms (PL)</a></span></footer>', '</footer> szkicu');
 fs.mkdirSync(path.join(R, 'dist'), { recursive: true });
 fs.writeFileSync(path.join(R, 'dist/index.html'), pub);
 
