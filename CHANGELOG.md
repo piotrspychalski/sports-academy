@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.15.2] — 2026-12-14 (wersja PL: te same szerokości co EN)
+
+### Zmienione
+- Krótsze polskie etykiety, żeby układ nie skakał przy przełączaniu PL ↔ EN: pasek suwaków (Wysiłek, Start, Węglowodany, Dni, glikogen niski / średni / wysoki), nazwy grup i tematów (Paliwa, Krążenie, Wchłanianie, Miocyt i mitochondrium, Regeneracja i paliwo, Suplementy z dowodami, Trening i odnowa) oraz najdłuższe podpisy rycin i wykresów.
+- Sprawdzone w przeglądarce: położenie i wysokość paska suwaków, tematów, mapy i paneli identyczne w PL i EN przy 1024, 1100, 1180, 1280, 1366, 1440, 1536, 1920 px i na telefonie.
+
 ## [0.15.1] — 2026-12-14 (wersja PL: identyfikatory i nowe zdania)
 
 ### Poprawione
