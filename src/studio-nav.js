@@ -18,7 +18,7 @@
   const css = `.vnav{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:70;display:flex;gap:2px;padding:3px;
     background:rgba(27,31,48,.88);border-radius:999px;font:600 12px/1 "IBM Plex Mono",ui-monospace,monospace;transition:opacity .3s}
     .vnav a{color:#F2F0F1;text-decoration:none;padding:7px 12px;border-radius:999px;white-space:nowrap}
-    .vnav a:hover{background:rgba(242,240,241,.15)} .vnav a[aria-current]{background:#F2F0F1;color:#1B5996}
+    .vnav a:hover{background:rgba(242,240,241,.15)} .vnav a[aria-current]{background:#F2F0F1;color:#2A568E}
     .vnav.idle{opacity:0;pointer-events:none} html.recording .vnav{display:none}`;
   const mount = () => {
     const st = document.createElement('style'); st.textContent = css; document.head.append(st);
