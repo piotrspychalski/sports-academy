@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.1] — 2026-12-14 (linki do House of EBM i autora)
+
+### Zmienione
+- Logo w nagłówku prowadzi na stronę główną https://houseofebm.com/.
+- Stopka po prawej: „Piotr Spychalski, MD, PhD” (link do piotrspychalski.pl) i „House of EBM” (link do houseofebm.com) przed linkami do Polityki i Regulaminu.
+- Stopka: link do SURGITOME bez podpisu „interactive 3D atlas of postoperative GI anatomy”.
+
 ## [0.14.0] — 2026-12-14 (paleta A Sports Academy)
 
 ### Zmienione
