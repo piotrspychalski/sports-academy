@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.14.2] — 2026-12-14 (napisy nie nachodzą na siebie)
+## [0.15.3] — 2026-12-14 (napisy nie nachodzą na siebie)
 
 ### Poprawione
 - Plakietka wysokości na mapie w trzech wierszach (wysokość, spadek VO₂max, SpO₂). Jeden długi wiersz „5000 m · VO₂max −30%” wchodził na głowę sylwetki.
@@ -8,6 +8,29 @@
 - Płuca (szczegół): podpis „CO₂” nad strzałką, jak „O₂”; wcześniej wchodził na „PaCO₂ (rest)”.
 - Wykres acetazolamidu: podpis „drug: +… on day 0” przy 5000 m nie zjeżdża na liczby osi.
 
+## [0.15.2] — 2026-12-14 (wersja PL: te same szerokości co EN)
+
+### Zmienione
+- Krótsze polskie etykiety, żeby układ nie skakał przy przełączaniu PL ↔ EN: pasek suwaków (Wysiłek, Start, Węglowodany, Dni, glikogen niski / średni / wysoki), nazwy grup i tematów (Paliwa, Krążenie, Wchłanianie, Miocyt i mitochondrium, Regeneracja i paliwo, Suplementy z dowodami, Trening i odnowa) oraz najdłuższe podpisy rycin i wykresów.
+- Sprawdzone w przeglądarce: położenie i wysokość paska suwaków, tematów, mapy i paneli identyczne w PL i EN przy 1024, 1100, 1180, 1280, 1366, 1440, 1536, 1920 px i na telefonie.
+
+## [0.15.1] — 2026-12-14 (wersja PL: identyfikatory i nowe zdania)
+
+### Poprawione
+- Wersja PL: numery PMID (i inne liczby bez przecinka tysięcy w EN) nie dostają spacji tysięcy („PMID 17848938”, nie „17 848 938”). Separator tylko tam, gdzie EN miał przecinek tysięcy. Test w `tests/jezyk.js`.
+
+### Dodane
+- PL dla 8 zdań z PR #3 (kreatyna i kreatynina we krwi, cystatyna C, KDIGO, działania niepożądane acetazolamidu, Baker 2010, czas pracy glikolizy); 3 hasła po zmienionych zdaniach usunięte (słownik 820 haseł).
+
+## [0.15.0] — 2026-12-14 (wersja polska)
+
+### Dodane
+- Przełącznik PL / EN w nagłówku Akademii. Wybór zapamiętany pod kluczem `hoebm-lang` (ten sam co na houseofebm.com); bez wyboru — język przeglądarki; `?lang=pl` otwiera wersję polską (w `build.js` `hreflang="pl"`).
+- Słownik `const PL` (815 haseł: tematy, panele narządów, odczyty, alerty, ryciny, wykresy, lista źródeł) w układzie SURGITOME: tłumaczone są gotowe teksty strony, kod mapy zostaje po angielsku. Liczby w kluczach to `#` i przechodzą do tłumaczenia same, w polskim zapisie, więc tłumaczenie nie zmienia żadnej wartości.
+- `tools/slownik_dopisz.js` (z SURGITOME, kierunek EN → PL), `tools/zbierz_teksty.py` (Chrome: teksty bez tłumaczenia), test `tests/jezyk.js` (składnia słownika, liczba miejsc na liczby, brak własnych liczb w tłumaczeniu).
+
+### Bez zmian
+- Ramka studia i slajdy (`#s=`) zawsze po angielsku. Hasło marki „Sports made clear” i cytowania (autor, rok) bez tłumaczenia.
 ## [0.14.1] — 2026-12-14 (linki do House of EBM i autora)
 
 ### Zmienione
