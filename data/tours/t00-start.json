@@ -1,0 +1,116 @@
+{
+ "id": "t00-start",
+ "start": true,
+ "topic": "1.1",
+ "base": { "intensity": 65 },
+ "tween": 1100,
+ "kroki": [
+  {
+   "focus": "#map",
+   "tekst": {
+    "en": "Welcome to Sports Academy. This page shows what happens inside the body during endurance exercise: where the energy comes from, and what limits you.",
+    "pl": "Witaj w Akademii Sportu. Ta strona pokazuje, co dzieje się w organizmie podczas wysiłku wytrzymałościowego: skąd bierze się energia i co Cię ogranicza."
+   },
+   "napis": { "en": "What happens inside the body during endurance exercise", "pl": "Co dzieje się w organizmie podczas wysiłku wytrzymałościowego" }
+  },
+  {
+   "set": { "intensity": 85 },
+   "focus": ["label[for=int]", "#int", "#intOut", "#tteOut"],
+   "tekst": {
+    "en": "You can change almost everything. Start with intensity. The harder you ride or run, the shorter you can keep going: that is the time in red.",
+    "pl": "Prawie wszystko możesz zmienić. Zacznij od wysiłku. Im mocniej jedziesz lub biegniesz, tym krócej wytrzymasz: pokazuje to czas na czerwono."
+   },
+   "napis": { "en": "Intensity: {#intMain}, {#tteOut}", "pl": "Wysiłek: {#intMain}, {#tteOut}" }
+  },
+  {
+   "set": { "intensity": 70, "time": 0 },
+   "focus": ["label[for=time]", "#time", "#timeOut", "#play"],
+   "tekst": {
+    "en": "Time moves the effort forward. Drag the slider or press Play.",
+    "pl": "Czas przesuwa wysiłek do przodu. Przeciągnij suwak albo naciśnij Start."
+   },
+   "napis": { "en": "Time: drag the slider or press Play", "pl": "Czas: przeciągnij suwak albo naciśnij Start" }
+  },
+  {
+   "set": { "time": 110 },
+   "tween": 6000,
+   "focus": "#map",
+   "tekst": {
+    "en": "Watch the body as the minutes pass: the muscles and liver run low on glycogen, the main fuel for hard exercise.",
+    "pl": "Patrz na sylwetkę, gdy mijają minuty: w mięśniach i wątrobie ubywa glikogenu, czyli głównego paliwa potrzebnego do intensywnego wysiłku."
+   },
+   "napis": { "en": "{#timeOut}: less glycogen in muscles and liver", "pl": "{#timeOut}: mniej glikogenu w mięśniach i wątrobie" },
+   "s": 8
+  },
+  {
+   "set": { "time": 0, "gph": 90 },
+   "focus": ["label[for=gph]", "#gph", "#gphOut", "#comp"],
+   "tekst": {
+    "en": "Next, choose how you top up that fuel: how much carbohydrate you take per hour, and which kind.",
+    "pl": "Dalej wybierz, jak uzupełniasz to paliwo: ile węglowodanów przyjmujesz na godzinę i jakich."
+   },
+   "napis": { "en": "Fuel: how much per hour, which kind", "pl": "Paliwo: ile na godzinę i jakie" }
+  },
+  {
+   "set": { "glycogen": "loaded" },
+   "focus": "#status",
+   "tekst": {
+    "en": "Here you set how full your glycogen stores are at the start: low, normal or loaded.",
+    "pl": "Tu ustawiasz, ile glikogenu masz na starcie: mało, średnio czy dużo."
+   },
+   "napis": { "en": "Glycogen at the start: low, normal, loaded", "pl": "Glikogen na starcie: niski, średni, wysoki" }
+  },
+  {
+   "set": { "glycogen": "normal", "altitude": 2500 },
+   "focus": ["label[for=alt]", "#alt", "#altOut", "#days", "#acz"],
+   "tekst": {
+    "en": "At altitude, less oxygen is available to the body. That changes how you use fuel and how much energy you have for exercise. Set the height, the days spent there, and acetazolamide, a drug used to prevent altitude sickness.",
+    "pl": "Na wysokości organizm ma mniej dostępnego tlenu. To zmienia gospodarkę paliwem i ilość energii dostępnej do wysiłku. Ustaw metry, liczbę dni na miejscu i acetazolamid, lek stosowany w zapobieganiu chorobie wysokościowej."
+   },
+   "napis": { "en": "Altitude, days there, acetazolamide", "pl": "Wysokość, dni na miejscu, acetazolamid" }
+  },
+  {
+   "set": { "altitude": 0 },
+   "focus": ["#vo2max", "#mass", "#ftp", "#ftpOut"],
+   "tekst": {
+    "en": "Then make it yours. Enter your VO₂max, your body mass and, if you know it, your FTP. Leave FTP empty and the model estimates it.",
+    "pl": "Teraz dopasuj model do siebie. Wpisz swoje VO₂max, masę ciała i FTP, jeśli je znasz. Puste pole FTP model oszacuje sam."
+   },
+   "napis": { "en": "Your VO₂max, body mass and FTP", "pl": "Twoje VO₂max, masa ciała i FTP" }
+  },
+  {
+   "focus": "#topics",
+   "tekst": {
+    "en": "There are 19 topics in five groups, from fuel to training and recovery. Each has a short text, a chart, and a voice walkthrough like this one.",
+    "pl": "Jest tu 19 tematów w pięciu grupach, od paliwa po trening i regenerację. Każdy ma krótki tekst, wykres i samouczek z głosem, taki jak ten."
+   },
+   "napis": { "en": "19 topics in five groups", "pl": "19 tematów w pięciu grupach" }
+  },
+  {
+   "set": { "organ": "liver", "pane": "organ" },
+   "focus": ["#oTitle", "#oLead", "#detWrap", "#readouts"],
+   "tekst": {
+    "en": "Click any organ on the body, for example the liver, to see what it is doing at your settings.",
+    "pl": "Kliknij dowolny narząd na sylwetce, na przykład wątrobę, i zobacz, co robi przy Twoich ustawieniach."
+   },
+   "napis": { "en": "Click an organ: what it does at your settings", "pl": "Kliknij narząd: co robi przy Twoich ustawieniach" }
+  },
+  {
+   "focus": ["#srcOpen", ".mobnav [data-src]"],
+   "tekst": {
+    "en": "The main numbers come from cited studies. Sources lists them, and says what is still only illustrative. This is education, not medical advice.",
+    "pl": "Najważniejsze liczby pochodzą z cytowanych badań. W Źródłach jest ich lista i informacja, co jest na razie tylko poglądowe. To edukacja, nie porada medyczna."
+   },
+   "napis": { "en": "Sources: the studies, and what is illustrative", "pl": "Źródła: lista badań i to, co poglądowe" }
+  },
+  {
+   "set": { "pane": "topic" },
+   "focus": ["#tTitle", "#tourBtn"],
+   "tekst": {
+    "en": "Now pick a topic and press Listen, or just move a slider and see what changes.",
+    "pl": "Teraz wybierz temat i naciśnij Posłuchaj albo po prostu przesuń suwak i zobacz, co się zmieni."
+   },
+   "napis": { "en": "Pick a topic and press Listen, or move a slider", "pl": "Wybierz temat i naciśnij Posłuchaj albo przesuń suwak" }
+  }
+ ]
+}
