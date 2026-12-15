@@ -1,5 +1,11 @@
 # Changelog
 
+## [Niewydane] — samouczek ogólny
+
+### Dodane
+- Samouczek „Jak działa ta strona” (12 kroków): po co jest Sports Academy i co można zmieniać (wysiłek, czas, węglowodany, glikogen, wysokość, zawodnik), tematy, narządy, źródła. Przycisk na mapie, na komputerze i telefonie. Głos po angielsku i po polsku.
+- Po zamknięciu samouczka ogólnego wracają temat, narząd i ustawienia sprzed włączenia.
+
 ## [0.16.4] — 2026-12-15 (samouczki na telefonie)
 
 ### Poprawione
