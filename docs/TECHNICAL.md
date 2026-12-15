@@ -44,6 +44,9 @@ pasek u dołu pokazuje tekst kroku, a głos czyta nagranie kroku. Pliki:
   ze skilla narracja-filmu-en), bo eleven_v4 pomija `<break>`; bez pliku słów — po ciszach.
 - Nagrania robocze (g1/g2 z panelu) w `nagrania-robocze/` (poza repo). Głos: klon „Piotr PL”, eleven_v4, stabilność 0,79,
   podobieństwo 1, siła klonu 0,59; w repo wersja g2.
+- Samouczek ogólny strony: `data/tours/t00-start.json` z `"start": true` (dokładnie jeden). Włącza go przycisk `#startBtn` na mapie;
+  po zamknięciu wracają temat, narząd i ustawienia widza.
+  Ma nagrania w obu językach: EN jak pozostałe (eleven_v4, jasna odmiana), PL `eleven_multilingual_v2` (skill narracja-filmu).
 
 Interfejs: `HoEBMSketch.tour.list/show(id, n)/stop/pause/state`, adres `?tour=<id>&step=<n>` (krok na pauzie, bez dźwięku),
 `postMessage({ hoebm: 'tour', ... })`. Ujawnienie klonu głosu (AI Act art. 50) jest w oknie Źródeł.

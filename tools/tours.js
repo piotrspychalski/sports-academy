@@ -4,6 +4,7 @@
 //   focus  — selektor CSS w szkicu albo lista (wspólny prostokąt); null = bez ramki
 //   tekst  — narracja kroku (na stronie także napis); napis — krótki podpis do rolek (≤ ~90 znaków, {#selektor} = wartość na żywo)
 //   s, tween, tempo — długość kroku bez nagrania, przejście suwaków (ms), zwolnienie zegara przy nagrywaniu rolek; nagrania: assets/tours/<id>/<n>.<en|pl>.mp3 (n od 1)
+//   start  — true = samouczek ogólny strony (przycisk #startBtn na mapie, nie przy temacie); topic to wtedy tylko stan szkicu na początku
 // Marketing bierze z tych samych kroków fragmenty do rolek (HoEBMSketch.tour.show, ?tour=<id>&step=<n>).
 // Użycie: node tools/tours.js   — sprawdza samouczki i nagrania
 const fs = require('fs'), path = require('path');
@@ -25,7 +26,8 @@ function compile(R) {
     const at = `samouczek ${T._file}`, id = T._file.replace(/\.json$/, '');
     if (T.id !== id) E.push(`${at}: id musi zgadzać się z nazwą pliku`);
     if (!nums.has(String(T.topic))) E.push(`${at}: nieznany temat "${T.topic}"`);
-    if (topics.has(String(T.topic))) E.push(`${at}: drugi samouczek dla tematu ${T.topic}`); topics.add(String(T.topic));
+    const tk = T.start ? 'start' : String(T.topic);
+    if (topics.has(tk)) E.push(`${at}: drugi samouczek ${T.start ? 'ogólny' : 'dla tematu ' + T.topic}`); topics.add(tk);
     if (!Array.isArray(T.kroki) || !T.kroki.length) { E.push(`${at}: brak kroków`); continue; }
     const A = {};
     T.kroki.forEach((k, i) => {
@@ -57,6 +59,6 @@ function emit(R, pub, must) {
 module.exports = { compile, emit, load };
 if (require.main === module) {
   const c = compile(path.join(__dirname, '..'));
-  for (const [id, T] of Object.entries(c.tours)) console.log(`${id}: temat ${T.topic}, kroków ${T.kroki.length}, nagrań en ${(T.audio.en || []).filter(Boolean).length} / pl ${(T.audio.pl || []).filter(Boolean).length}`);
+  for (const [id, T] of Object.entries(c.tours)) console.log(`${id}: ${T.start ? 'ogólny' : 'temat ' + T.topic}, kroków ${T.kroki.length}, nagrań en ${(T.audio.en || []).filter(Boolean).length} / pl ${(T.audio.pl || []).filter(Boolean).length}`);
   if (c.errors.length) { console.error('- ' + c.errors.join('\n- ')); process.exit(1); }
 }

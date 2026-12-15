@@ -1,11 +1,17 @@
 # Changelog
 
-## [0.17.0] — 2026-12-16 (samouczki po polsku)
+## [0.18.0] — 2026-12-16 (samouczki po polsku)
 
 ### Dodane
-- Polska narracja we wszystkich 19 samouczkach (95 kroków). W wersji PL gra polski głos; wcześniej grał angielski z polskimi napisami.
+- Polska narracja w 19 samouczkach tematów (95 kroków). W wersji PL gra polski głos; wcześniej grał angielski z polskimi napisami.
 - `tools/tours_mowa_pl.json`: polski tekst do czytania (liczby słownie, skróty angielskie wymawiane po angielsku). Po zmianie polskiego tekstu w `data/tours` trzeba poprawić go też tam i nagrać krok od nowa.
 - Test: samouczek ma nagrania w danym języku dla wszystkich kroków albo dla żadnego.
+
+## [0.17.0] — 2026-12-16 (samouczek ogólny)
+
+### Dodane
+- Samouczek „Jak działa ta strona” (12 kroków): po co jest Sports Academy i co można zmieniać (wysiłek, czas, węglowodany, glikogen, wysokość, zawodnik), tematy, narządy, źródła. Przycisk na mapie, na komputerze i telefonie. Głos po angielsku i po polsku.
+- Po zamknięciu samouczka ogólnego wracają temat, narząd i ustawienia sprzed włączenia.
 
 ## [0.16.5] — 2026-12-16 (głos w sześciu samouczkach)
 
