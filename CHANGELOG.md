@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.3] — 2026-12-15 (jeden pasek, licznik odwiedzin)
+
+### Zmienione
+- Nagłówek jest częścią wspólnego paska House of EBM: logo tylko raz, figura ma więcej miejsca. Na telefonie „Żywienie · zawodnik” i „Źródła” są w pasku.
+
+### Dodane
+- Licznik odwiedzin GoatCounter (bez cookies, ten sam co houseofebm.com), razem ze źródłem wejścia z innych stron House of EBM.
+
 ## [0.16.2] — 2026-12-15 (panele pod wspólnym paskiem, nowy adres SURGITOME)
 
 ### Poprawione
