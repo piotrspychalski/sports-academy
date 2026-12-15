@@ -45,6 +45,8 @@ pub = must(pub, /<title>[^<]*<\/title>/, () => `<title>Sports Academy · House o
 pub = must(pub, '<header class="top">', '<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">Sports Academy: interactive figure on endurance-sport physiology</h1>\n<header class="top">', '<header class="top">');
 // Stopka: dokumenty prawne serwisu houseofebm.com (po polsku)
 pub = must(pub, '</footer>', '<span class="xlink"><a href="https://piotrspychalski.pl/">Piotr Spychalski, MD, PhD</a> · <a href="https://houseofebm.com/">House of EBM</a> · <a href="https://houseofebm.com/prywatnosc/" hreflang="pl">Privacy policy (PL)</a> · <a href="https://houseofebm.com/regulamin/" hreflang="pl">Terms (PL)</a></span></footer>', '</footer> szkicu');
+// Wspólny pasek stron House of EBM z przełącznikiem PL/EN (kursy/src/publiczne/pasek.js, ten sam serwer: houseofebm.com)
+pub = must(pub, '<body>', '<body>\n<script src="/pasek.js" data-strona="sa" data-tryb="aplikacja"></script>', '<body> szkicu');
 fs.mkdirSync(path.join(R, 'dist'), { recursive: true });
 fs.writeFileSync(path.join(R, 'dist/index.html'), pub);
 

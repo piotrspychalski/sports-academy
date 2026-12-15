@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.15.5] — 2026-12-15 (wspólny pasek House of EBM)
+
+### Zmienione
+- Nad nagłówkiem jest wspólny pasek stron House of EBM (`https://houseofebm.com/pasek.js`, wstawia go build.js); przełącznik PL/EN jest teraz w nim. Figura dalej mieści się w jednym ekranie (`--pasek-h`).
+
 ## [0.15.4] — 2026-12-15 (PL dla legendy 4.1 i plakietki wysokości)
 
 ### Poprawione
