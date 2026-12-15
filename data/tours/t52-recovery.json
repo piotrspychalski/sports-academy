@@ -1,0 +1,93 @@
+{
+ "id": "t52-recovery",
+ "topic": "5.2",
+ "organ": "muscle",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "After exercise that empties glycogen, muscle refills it in two phases: fast for the first 30 to 60 minutes, then more slowly for hours.",
+    "pl": "Po wysiłku, który opróżnia glikogen, mięsień odbudowuje go w dwóch fazach: szybko przez pierwsze 30–60 minut, potem wolniej przez godziny."
+   },
+   "napis": {
+    "en": "Refilling: fast for 30–60 min, then slow",
+    "pl": "Odbudowa: szybko przez 30–60 min, potem wolno"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Study by Ivy and colleagues, 1988: with carbohydrate straight after exercise, glycogen storage in the first 2 hours was 7.7. With carbohydrate 2 hours later it was 2.5, about a third.",
+    "pl": "Badanie Ivy'ego i wsp. (1988): z węglowodanami od razu po wysiłku odbudowa glikogenu w pierwszych 2 godzinach wyniosła 7,7. Z węglowodanami 2 godziny później 2,5, czyli około jednej trzeciej."
+   },
+   "napis": {
+    "en": "Ivy 1988: eat right away, glycogen refills about 3× faster in the first 2 h",
+    "pl": "Ivy 1988: jedz od razu, glikogen odbudowuje się ok. 3× szybciej w pierwszych 2 h"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "With enough carbohydrate, the stores can be back by the next day's training.",
+    "pl": "Przy wystarczającej ilości węglowodanów zapasy mogą wrócić do treningu następnego dnia."
+   },
+   "napis": {
+    "en": "Enough carbohydrate: back by the next day",
+    "pl": "Dość węglowodanów: zapasy wracają do następnego dnia"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "Fructose or sucrose refills the liver faster than glucose alone.",
+    "pl": "Fruktoza lub sacharoza szybciej odbudowują wątrobę niż sama glukoza."
+   },
+   "napis": {
+    "en": "Liver: fructose or sucrose refill it faster",
+    "pl": "Wątroba: szybciej z fruktozą lub sacharozą"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "Protein adds to glycogen only when carbohydrate is short, but it raises muscle protein building.",
+    "pl": "Białko zwiększa odbudowę glikogenu tylko przy niedoborze węglowodanów, ale nasila budowę białek mięśniowych."
+   },
+   "napis": {
+    "en": "Protein: builds muscle protein",
+    "pl": "Białko: buduje białka mięśniowe"
+   }
+  }
+ ]
+}

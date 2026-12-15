@@ -1,0 +1,119 @@
+{
+ "id": "t22-gut-absorption",
+ "topic": "2.2",
+ "organ": "gut",
+ "base": {
+  "intensity": 65,
+  "gph": 60,
+  "comp": "glc"
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Sugar enters the blood through two doors in the gut wall.",
+    "pl": "Cukier wchodzi do krwi przez dwoje drzwi w ścianie jelita."
+   },
+   "napis": {
+    "en": "Two doors for sugar in the gut wall",
+    "pl": "Dwoje drzwi dla cukru w ścianie jelita"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Glucose, also from maltodextrin, goes through SGLT1. This door tops out at about 60 g per hour.",
+    "pl": "Glukoza, także z maltodekstryny, przechodzi przez SGLT1. Te drzwi przepuszczają najwyżej około 60 g na godzinę."
+   },
+   "napis": {
+    "en": "Glucose - SGLT1: tops out at about 60 g/h",
+    "pl": "Glukoza – SGLT1: najwyżej około 60 g/h"
+   }
+  },
+  {
+   "set": {
+    "gph": 90,
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Give 90 g per hour of glucose alone, and the extra does not get through. What is not absorbed stays in the gut and can cause symptoms.",
+    "pl": "Przy 90 g samej glukozy na godzinę nadwyżka nie przechodzi. Co się nie wchłonie, zostaje w jelicie i może dawać objawy."
+   },
+   "napis": {
+    "en": "90 g/h of glucose alone: the extra stays in the gut",
+    "pl": "90 g/h samej glukozy: nadwyżka zostaje w jelicie"
+   }
+  },
+  {
+   "set": {
+    "comp": "gf",
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Add fructose. It uses a second door, GLUT5, so glucose with fructose lifts the ceiling to about 90 g per hour.",
+    "pl": "Dodajmy fruktozę. Korzysta z drugich drzwi, GLUT5, więc glukoza z fruktozą podnosi sufit do około 90 g na godzinę."
+   },
+   "napis": {
+    "en": "Fructose - GLUT5: together up to about 90 g/h",
+    "pl": "Fruktoza – GLUT5: razem do około 90 g/h"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details",
+   "tekst": {
+    "en": "Study by Currell and Jeukendrup, 2008: 8 trained cyclists took 1.8 g per minute for 2 hours, then rode a time trial of about an hour. Glucose with fructose was 8% faster than glucose alone.",
+    "pl": "Badanie Currella i Jeukendrupa (2008): 8 wytrenowanych kolarzy przyjmowało 1,8 g na minutę przez 2 godziny, potem jechało próbę czasową około godziny. Glukoza z fruktozą dała wynik o 8% lepszy niż sama glukoza."
+   },
+   "napis": {
+    "en": "Currell & Jeukendrup 2008: glucose + fructose 8% faster than glucose alone",
+    "pl": "Currell i Jeukendrup 2008: glukoza + fruktoza o 8% szybciej niż sama glukoza"
+   },
+   "s": 7
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, below about 60 g per hour glucose alone is absorbed in full. The type of carbohydrate matters only above that.",
+    "pl": "Tak więc poniżej około 60 g na godzinę sama glukoza wchłania się w całości. Rodzaj węglowodanów ma znaczenie dopiero powyżej."
+   },
+   "napis": {
+    "en": "So: the type matters only above about 60 g/h",
+    "pl": "Tak więc: rodzaj ma znaczenie dopiero powyżej 60 g/h"
+   }
+  }
+ ]
+}

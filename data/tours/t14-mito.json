@@ -1,0 +1,95 @@
+{
+ "id": "t14-mito",
+ "topic": "1.4",
+ "organ": "mito",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Inside the muscle cell, glucose is first split in the cytosol. That gives a quick but small 2 to 3 ATP.",
+    "pl": "W komórce mięśniowej glukoza jest najpierw rozkładana w cytozolu. Daje to szybko, ale niewiele: 2–3 ATP."
+   },
+   "napis": {
+    "en": "Cytosol: quick but small, 2–3 ATP",
+    "pl": "Cytozol: szybko, ale mało, 2–3 ATP"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "The mitochondrion finishes the job with oxygen: about 30 to 32 ATP in all.",
+    "pl": "Mitochondrium kończy pracę z udziałem tlenu: łącznie około 30–32 ATP."
+   },
+   "napis": {
+    "en": "Mitochondrion, with oxygen: about 30–32 ATP",
+    "pl": "Mitochondrium, z tlenem: około 30–32 ATP"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Speed against size. Phosphocreatine lasts 10 to 15 seconds, glycolysis to lactate 30 to 90 seconds, carbohydrate burned to CO₂ 1 to 3 hours, and fat for days.",
+    "pl": "Szybkość kontra pojemność. Fosfokreatyny starcza na 10–15 s, glikolizy do mleczanu na 30–90 s, spalania węglowodanów do CO₂ na 1–3 h, a tłuszczu na dni."
+   },
+   "napis": {
+    "en": "Faster sources run out sooner",
+    "pl": "Szybsze źródła kończą się wcześniej"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "Fat gives more ATP per gram, but less per unit of oxygen: about 2.45 ATP per oxygen atom, against 2.78 for carbohydrate.",
+    "pl": "Tłuszcz daje więcej ATP z grama, ale mniej na jednostkę tlenu: około 2,45 ATP na atom tlenu wobec 2,78 dla węglowodanów."
+   },
+   "napis": {
+    "en": "Per oxygen atom: fat 2.45 ATP, carbohydrate 2.78",
+    "pl": "Na atom tlenu: tłuszcz 2,45 ATP, węglowodany 2,78"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, when oxygen is short, carbohydrate gives more ATP. That is one reason it is favored at high intensity.",
+    "pl": "Tak więc przy niedoborze tlenu węglowodany dają więcej ATP. To jeden z powodów, dla których dominują przy dużej intensywności."
+   },
+   "napis": {
+    "en": "So: short of oxygen, carbohydrate gives more ATP",
+    "pl": "Tak więc: przy braku tlenu więcej ATP dają węglowodany"
+   }
+  }
+ ]
+}

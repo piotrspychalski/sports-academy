@@ -1,0 +1,100 @@
+{
+ "id": "t43-acz",
+ "topic": "4.3",
+ "organ": "kidney",
+ "base": {
+  "altitude": 4000,
+  "days": 0
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Acetazolamide blocks an enzyme in the kidney, so bicarbonate is lost in the urine and the blood turns slightly acidic.",
+    "pl": "Acetazolamid blokuje enzym w nerce, więc wodorowęglany uciekają z moczem, a krew lekko się zakwasza."
+   },
+   "napis": {
+    "en": "Kidney loses bicarbonate, blood slightly acidic",
+    "pl": "Nerka traci wodorowęglany, krew lekko kwaśnieje"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "That offsets the alkalosis from breathing harder at altitude, so breathing responds more fully to low oxygen.",
+    "pl": "To równoważy zasadowicę od szybszego oddychania na wysokości, więc oddech pełniej reaguje na brak tlenu."
+   },
+   "napis": {
+    "en": "Breathing responds more fully to low oxygen",
+    "pl": "Oddech pełniej reaguje na brak tlenu"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "days": 7
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Without the drug, resting oxygen saturation at 4000 meters rises by about 5 points over the first week.",
+    "pl": "Bez leku saturacja w spoczynku na 4000 m rośnie w pierwszym tygodniu o około 5 punktów."
+   },
+   "napis": {
+    "en": "No drug: SpO₂ +5 points over the first week",
+    "pl": "Bez leku: SpO₂ +5 punktów w pierwszym tygodniu"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "days": 0,
+    "acetazolamide": true
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "With acetazolamide it is about 3 points higher from day zero.",
+    "pl": "Z acetazolamidem jest wyższa o około 3 punkty już od dnia zerowego."
+   },
+   "napis": {
+    "en": "Acetazolamide: +3 points on day 0",
+    "pl": "Acetazolamid: +3 punkty w dniu 0"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "Tingling is the most common side effect. Whether to take it is a decision for a doctor.",
+    "pl": "Najczęstszym działaniem niepożądanym jest mrowienie. Decyzję o przyjmowaniu podejmuje lekarz."
+   },
+   "napis": {
+    "en": "Side effect: tingling. The decision: a doctor's",
+    "pl": "Działanie niepożądane: mrowienie. Decyzja: lekarza"
+   }
+  }
+ ]
+}

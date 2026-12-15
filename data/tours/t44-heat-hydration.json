@@ -1,0 +1,92 @@
+{
+ "id": "t44-heat-hydration",
+ "topic": "4.4",
+ "organ": "blood",
+ "base": {},
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Working muscle makes heat. During exercise the body loses it mainly by evaporating sweat.",
+    "pl": "Pracujący mięsień wytwarza ciepło. W wysiłku organizm oddaje je głównie przez parowanie potu."
+   },
+   "napis": {
+    "en": "Muscle makes heat; sweat takes it away",
+    "pl": "Mięsień wytwarza ciepło, pot je odprowadza"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Once sweat losses pass about 2% of body mass, heart rate and core temperature climb, stroke volume falls, and endurance shortens.",
+    "pl": "Gdy utrata potu przekroczy około 2% masy ciała, rośnie tętno i temperatura głęboka, spada objętość wyrzutowa, a wytrzymałość się skraca."
+   },
+   "napis": {
+    "en": "Above about 2% of body mass lost: endurance falls",
+    "pl": "Powyżej około 2% utraty masy ciała: wytrzymałość spada"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details:last-of-type",
+   "tekst": {
+    "en": "Drinking more than you lose is dangerous too. Study by Almond and colleagues, Boston Marathon 2002: 13% of 488 runners had low blood sodium at the finish, and 0.6% critically low.",
+    "pl": "Picie więcej, niż się traci, też jest groźne. Badanie Almonda i wsp., maraton bostoński 2002: 13% z 488 biegaczy miało na mecie niski sód we krwi, a 0,6% krytycznie niski."
+   },
+   "napis": {
+    "en": "Boston Marathon 2002: 13% of 488 runners had low blood sodium",
+    "pl": "Maraton bostoński 2002: 13% z 488 biegaczy z niskim sodem"
+   },
+   "s": 7
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details:last-of-type",
+   "tekst": {
+    "en": "The main risk factors were gaining weight during the race, that is drinking more than was lost, and finishing slower than 4 hours.",
+    "pl": "Główne czynniki ryzyka to przybranie na wadze w trakcie biegu, czyli picie więcej, niż się straciło, oraz czas powyżej 4 godzin."
+   },
+   "napis": {
+    "en": "Risk: weight gain during the race, finish over 4 h",
+    "pl": "Ryzyko: przyrost masy w biegu, czas powyżej 4 h"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, limit body-mass loss during exercise, but never gain weight.",
+    "pl": "Tak więc ograniczaj utratę masy ciała w wysiłku, ale nigdy nie przybieraj na wadze."
+   },
+   "napis": {
+    "en": "So: limit weight loss, but never gain weight",
+    "pl": "Tak więc: ograniczaj utratę masy, ale nie przybieraj"
+   }
+  }
+ ]
+}

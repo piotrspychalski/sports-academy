@@ -1,0 +1,99 @@
+{
+ "id": "t32-vent",
+ "topic": "3.2",
+ "organ": "lungs",
+ "base": {
+  "intensity": 40
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Breathing rises with oxygen uptake, then faster at two thresholds.",
+    "pl": "Oddech rośnie razem z poborem tlenu, potem szybciej przy dwóch progach."
+   },
+   "napis": {
+    "en": "Breathing rises faster at two thresholds",
+    "pl": "Oddech przyspiesza przy dwóch progach"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 61
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "The first, VT1, lies close to LT1 and marks the end of easy exercise.",
+    "pl": "Pierwszy, VT1, leży blisko LT1 i wyznacza koniec łatwego wysiłku."
+   },
+   "napis": {
+    "en": "VT1, close to LT1: the end of easy exercise",
+    "pl": "VT1, blisko LT1: koniec łatwego wysiłku"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 75
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "At the second, the respiratory compensation point, breathing outpaces CO₂ output to offset the acid from lactate production.",
+    "pl": "Przy drugim, punkcie kompensacji oddechowej (RCP), oddech wyprzedza wydalanie CO₂, żeby zrównoważyć kwas z produkcji mleczanu."
+   },
+   "napis": {
+    "en": "RCP: breathing offsets the acid from lactate",
+    "pl": "RCP: oddech równoważy kwas z mleczanu"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 75,
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "The same thresholds frame how long an effort can last: hours below the first, about an hour near the maximal lactate steady state.",
+    "pl": "Te same progi wyznaczają, jak długo wysiłek może trwać: godziny poniżej pierwszego, około godziny przy maksymalnym stanie równowagi mleczanowej."
+   },
+   "napis": {
+    "en": "Near the maximal lactate steady state: about an hour",
+    "pl": "Przy maks. stanie równowagi mleczanowej: około godziny"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 100,
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "At VO₂max, only minutes: about 3.5 to 6.",
+    "pl": "Przy VO₂max tylko minuty: około 3,5–6."
+   },
+   "napis": {
+    "en": "At VO₂max: about 3.5–6 minutes",
+    "pl": "Przy VO₂max: około 3,5–6 minut"
+   }
+  }
+ ]
+}
