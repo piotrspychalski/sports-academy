@@ -1,0 +1,93 @@
+{
+ "id": "t41-altitude",
+ "topic": "4.1",
+ "organ": "lungs",
+ "base": {
+  "intensity": 70,
+  "altitude": 0
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Higher up, air pressure falls and each breath carries less oxygen. VO₂max drops by about 6% per 1000 m.",
+    "pl": "Wyżej spada ciśnienie powietrza i każdy oddech niesie mniej tlenu. VO₂max spada o około 6% na 1000 m."
+   },
+   "napis": {
+    "en": "VO₂max (blue) falls by about 6% per 1000 m",
+    "pl": "VO₂max (niebieski) spada o około 6% na 1000 m"
+   }
+  },
+  {
+   "focus": [
+    "#intSub",
+    "#tteOut"
+   ],
+   "tekst": {
+    "en": "At sea level: this pace as a share of VO₂max, and the time to exhaustion.",
+    "pl": "Na poziomie morza: to tempo jako odsetek VO₂max i czas do wyczerpania."
+   },
+   "napis": {
+    "en": "Sea level: this pace is {#intSub}, {#tteOut}",
+    "pl": "Poziom morza: to tempo to {#intSub}, {#tteOut}"
+   }
+  },
+  {
+   "set": {
+    "altitude": 2500
+   },
+   "focus": [
+    "#intSub",
+    "#tteOut"
+   ],
+   "tekst": {
+    "en": "At 2500 m the same pace needs the same oxygen, but it is now a larger share of a smaller VO₂max. 70% becomes about 81%, so the effort is harder and shorter.",
+    "pl": "Na 2500 m to samo tempo wymaga tyle samo tlenu, ale to teraz większa część mniejszego VO₂max. 70% staje się około 81%, więc wysiłek jest cięższy i krótszy."
+   },
+   "napis": {
+    "en": "2500 m, the same pace: {#intSub}, {#tteOut}",
+    "pl": "2500 m, to samo tempo: {#intSub}, {#tteOut}"
+   }
+  },
+  {
+   "set": {
+    "altitude": 4000
+   },
+   "focus": [
+    "#intSub",
+    "#tteOut"
+   ],
+   "tekst": {
+    "en": "At 4000 m, harder still.",
+    "pl": "Na 4000 m jeszcze ciężej."
+   },
+   "napis": {
+    "en": "4000 m: {#intSub}, {#tteOut}",
+    "pl": "4000 m: {#intSub}, {#tteOut}"
+   }
+  },
+  {
+   "set": {
+    "pane": "organ"
+   },
+   "focus": "#readouts",
+   "tekst": {
+    "en": "Less oxygen in each breath means less oxygen in the blood. Oxygen saturation, SpO₂, falls.",
+    "pl": "Mniej tlenu w każdym oddechu to mniej tlenu we krwi. Saturacja, SpO₂, spada."
+   },
+   "napis": {
+    "en": "Less oxygen in each breath, less in the blood (SpO₂)",
+    "pl": "Mniej tlenu w oddechu, mniej we krwi (SpO₂)"
+   },
+   "s": 6
+  }
+ ]
+}

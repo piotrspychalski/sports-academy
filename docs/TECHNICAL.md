@@ -31,6 +31,23 @@ chowa się po 2 s bez ruchu myszy i znika przy przechwytywaniu i nagrywaniu.
   instrukcja: `.claude/skills/sketch-slides/SKILL.md`.
 - `tools/zamek.js` — szyfrowanie stron studia: PBKDF2-SHA256 (310 000 iteracji) → AES-256-GCM przy budowie, WebCrypto w przeglądarce.
 
+## Samouczki z narracją (od 0.16.0)
+
+Przycisk z głośnikiem w nagłówku tematu odtwarza samouczek: kroki ustawiają szkic (`set`), ramka podświetla elementy (`focus`),
+pasek u dołu pokazuje tekst kroku, a głos czyta nagranie kroku. Pliki:
+- `data/tours/<id>.json` — `{id, topic, organ?, base, tween?, kroki: [{set, focus, tekst:{en,pl}, napis:{en,pl}, s?}]}`.
+  `napis` (do 110 znaków, może mieć `{#sel}` = wartość na żywo) służy rolkom; `set.open` otwiera sekcje „więcej” (numery od 1).
+- `assets/tours/<id>/<n>.<lang>.mp3` — nagranie kroku. Na razie tylko EN; wersja PL gra głos EN z polskimi napisami.
+- `tools/tours.js` — walidacja i wpięcie do `dist` (wywołuje `build.js`); `tests/samouczki.js`.
+- `tools/tours_tts.py` — tekst do ElevenLabs (zapis fonetyczny skrótów, `<break>` między krokami);
+  `tools/tours_tnij.py` — cięcie nagrania na kroki: z czasami słów Whispera (`<nagranie>.slowa.json`, skrypt `slowa.py`
+  ze skilla narracja-filmu-en), bo eleven_v4 pomija `<break>`; bez pliku słów — po ciszach.
+- Nagrania robocze (g1/g2 z panelu) w `nagrania-robocze/` (poza repo). Głos: klon „Piotr PL”, eleven_v4, stabilność 0,79,
+  podobieństwo 1, siła klonu 0,59; w repo wersja g2.
+
+Interfejs: `HoEBMSketch.tour.list/show(id, n)/stop/pause/state`, adres `?tour=<id>&step=<n>` (krok na pauzie, bez dźwięku),
+`postMessage({ hoebm: 'tour', ... })`. Ujawnienie klonu głosu (AI Act art. 50) jest w oknie Źródeł.
+
 ## Studio nagrań
 
 Szkic Akademii w ramce (`./sketch/energy-map.html`, ten sam origin) ma stały rozmiar: 500 × 515 (kadr „strefa Reels”) albo 450 × 800

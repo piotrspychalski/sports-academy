@@ -1,0 +1,95 @@
+{
+ "id": "t21-flow",
+ "topic": "2.1",
+ "organ": "gut",
+ "base": {
+  "intensity": 40
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "During exercise cardiac output rises and is redistributed. Working muscle gets more, the gut and liver get less.",
+    "pl": "W wysiłku rzut serca rośnie i rozkłada się inaczej. Pracujący mięsień dostaje więcej, jelito i wątroba mniej."
+   },
+   "napis": {
+    "en": "Muscle gets more blood, the gut and liver less",
+    "pl": "Mięsień dostaje więcej krwi, jelito i wątroba mniej"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "intensity": 85
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "With long or hard exercise, blood flow to the gut can fall by 80% or more.",
+    "pl": "Przy długim lub ciężkim wysiłku przepływ krwi przez jelito może spaść o 80% i więcej."
+   },
+   "napis": {
+    "en": "Hard exercise: gut blood flow down 80% or more",
+    "pl": "Ciężki wysiłek: przepływ w jelicie spada o 80% i więcej"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "30 to 50% of endurance athletes report gut complaints. Less blood to the gut is thought to be the main cause, worse when dehydrated.",
+    "pl": "30–50% sportowców wytrzymałościowych zgłasza dolegliwości jelitowe. Za główną przyczynę uważa się mniejszy przepływ krwi, gorszy przy odwodnieniu."
+   },
+   "napis": {
+    "en": "30–50% of endurance athletes report gut complaints",
+    "pl": "30–50% sportowców zgłasza dolegliwości jelitowe"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "The gut can be trained. Two weeks of daily runs with 90 grams of carbohydrate per hour cut gut symptoms by about 60%.",
+    "pl": "Jelito da się wytrenować. Dwa tygodnie codziennych biegów z 90 g węglowodanów na godzinę zmniejszyły objawy jelitowe o około 60%."
+   },
+   "napis": {
+    "en": "Gut training: symptoms down about 60%",
+    "pl": "Trening jelita: objawy mniejsze o około 60%"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, practice your race fueling in training.",
+    "pl": "Tak więc ćwicz jedzenie wyścigowe na treningach."
+   },
+   "napis": {
+    "en": "So: practice race fueling in training",
+    "pl": "Tak więc: ćwicz jedzenie wyścigowe na treningach"
+   }
+  }
+ ]
+}

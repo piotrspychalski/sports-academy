@@ -1,0 +1,93 @@
+{
+ "id": "t53-women",
+ "topic": "5.3",
+ "organ": "adipose",
+ "base": {
+  "intensity": 50
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "At the same relative intensity, women burn proportionally more fat than men, partly because of estrogen.",
+    "pl": "Przy tej samej intensywności względnej kobiety spalają proporcjonalnie więcej tłuszczu niż mężczyźni, częściowo z powodu estrogenów."
+   },
+   "napis": {
+    "en": "Women burn proportionally more fat",
+    "pl": "Kobiety spalają proporcjonalnie więcej tłuszczu"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Study by Venables and colleagues, 2005, in 300 adults: in women, fat burning peaked higher, and at 52% of VO₂max, against 45% in men.",
+    "pl": "Badanie Venables i wsp. (2005) u 300 dorosłych: u kobiet szczyt spalania tłuszczu był wyższy i wypadał przy 52% VO₂max, u mężczyzn przy 45%."
+   },
+   "napis": {
+    "en": "Venables 2005: Fatmax 52% VO₂max in women, 45% in men",
+    "pl": "Venables 2005: Fatmax 52% VO₂max u kobiet, 45% u mężczyzn"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "In trained athletes the difference shrinks. The menstrual cycle changes performance only trivially on average.",
+    "pl": "U wytrenowanych sportowców różnica maleje. Cykl miesiączkowy zmienia wydolność średnio tylko nieznacznie."
+   },
+   "napis": {
+    "en": "Menstrual cycle: trivial effect on average",
+    "pl": "Cykl miesiączkowy: średnio nieznaczny wpływ"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "The bigger risk, in women and men, is low energy availability: too little food for the training load.",
+    "pl": "Większym ryzykiem, u kobiet i mężczyzn, jest niska dostępność energii: za mało jedzenia na dane obciążenie treningowe."
+   },
+   "napis": {
+    "en": "The bigger risk: too little food for the training load",
+    "pl": "Większe ryzyko: za mało jedzenia na trening"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "It disturbs hormones, bone and performance. Missed periods should be assessed by a doctor.",
+    "pl": "Zaburza hormony, kości i wydolność. Brak miesiączki wymaga oceny lekarza."
+   },
+   "napis": {
+    "en": "Missed periods: see a doctor",
+    "pl": "Brak miesiączki: do lekarza"
+   }
+  }
+ ]
+}

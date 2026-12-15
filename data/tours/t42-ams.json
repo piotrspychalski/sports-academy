@@ -1,0 +1,76 @@
+{
+ "id": "t42-ams",
+ "topic": "4.2",
+ "organ": "lungs",
+ "base": {
+  "intensity": 50
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Acute mountain sickness is headache with other symptoms after a recent ascent. It usually starts 4 to 12 hours after arrival.",
+    "pl": "Ostra choroba górska to ból głowy z innymi objawami po niedawnym wejściu na wysokość. Zwykle zaczyna się 4–12 godzin po dotarciu."
+   },
+   "napis": {
+    "en": "AMS: headache and more, 4–12 h after arrival",
+    "pl": "Choroba górska: ból głowy i nie tylko, 4–12 h po dotarciu"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Study by Maggiorini and colleagues, 1990, in Swiss Alps huts: 9% of climbers had it at 2850 meters, 34% at 3650, and 53% at 4559.",
+    "pl": "Badanie Maggioriniego i wsp. (1990) w schroniskach Alp Szwajcarskich: chorowało 9% wspinaczy na 2850 m, 34% na 3650 m i 53% na 4559 m."
+   },
+   "napis": {
+    "en": "Maggiorini 1990: 9% at 2850 m, 53% at 4559 m",
+    "pl": "Maggiorini 1990: 9% na 2850 m, 53% na 4559 m"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "The main protection is a slow ascent. Above 2500 to 3000 meters, raise your sleeping altitude by no more than 300 to 600 meters a night.",
+    "pl": "Główną ochroną jest powolne wchodzenie. Powyżej 2500–3000 m podnoś wysokość noclegu najwyżej o 300–600 m na dobę."
+   },
+   "napis": {
+    "en": "Sleep no more than 300–600 m higher each night",
+    "pl": "Śpij najwyżej 300–600 m wyżej każdej nocy"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "Confusion, drowsiness or unsteady walking point to cerebral edema. Descend at once.",
+    "pl": "Splątanie, senność lub chwiejny chód wskazują na obrzęk mózgu. Natychmiast schodź niżej."
+   },
+   "napis": {
+    "en": "Confusion or unsteady walking: descend at once",
+    "pl": "Splątanie lub chwiejny chód: natychmiast w dół"
+   }
+  }
+ ]
+}

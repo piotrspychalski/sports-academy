@@ -1,0 +1,102 @@
+{
+ "id": "t12-fuel-mix",
+ "topic": "1.2",
+ "base": {
+  "intensity": 30
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Fat and carbohydrate are always burned together. Intensity sets the mix: pink is fat, blue is carbohydrate.",
+    "pl": "Tłuszcz i węglowodany spalamy zawsze razem. Intensywność ustala proporcje: różowy to tłuszcz, niebieski to węglowodany."
+   },
+   "napis": {
+    "en": "Share of fuel by intensity: pink = fat, blue = carbohydrate",
+    "pl": "Udział paliw wg intensywności: różowy = tłuszcz, niebieski = węglowodany"
+   },
+   "s": 6
+  },
+  {
+   "set": {
+    "intensity": 48,
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "At about 48% of VO₂max, fat still covers about half of the energy. Attention! Fatmax, the peak of fat burning in grams per minute, also sits at about 48% in the general population. That is not the same as the share of fat.",
+    "pl": "Przy około 48% VO₂max tłuszcz wciąż daje mniej więcej połowę energii. Uwaga! Fatmax, czyli szczyt spalania tłuszczu w gramach na minutę, w populacji ogólnej też wypada przy około 48%. To nie to samo co udział tłuszczu."
+   },
+   "napis": {
+    "en": "About 48% VO₂max: fat still covers about half. Fat burning peaks here (Fatmax)",
+    "pl": "Około 48% VO₂max: tłuszcz wciąż daje połowę. Tu szczyt spalania tłuszczu (Fatmax)"
+   },
+   "s": 6
+  },
+  {
+   "set": {
+    "intensity": 65,
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Go harder, and carbohydrate takes over. This is the crossover.",
+    "pl": "Im ciężej, tym bardziej przejmują węglowodany. To tzw. crossover."
+   },
+   "napis": {
+    "en": "Go harder: carbohydrate takes over (the crossover)",
+    "pl": "Ciężej: przejmują węglowodany (crossover)"
+   }
+  },
+  {
+   "set": {
+    "intensity": 90,
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Close to VO₂max, carbohydrate supplies almost all of the energy.",
+    "pl": "Blisko VO₂max prawie całą energię dają węglowodany."
+   },
+   "napis": {
+    "en": "Close to VO₂max: almost all carbohydrate",
+    "pl": "Blisko VO₂max: prawie same węglowodany"
+   }
+  },
+  {
+   "set": {
+    "pane": "organ"
+   },
+   "focus": "#gauges",
+   "tekst": {
+    "en": "In the working muscle at this pace: little fat and a lot of glucose burned to CO₂.",
+    "pl": "W pracującym mięśniu przy tym tempie: mało tłuszczu i dużo glukozy spalanej do CO₂."
+   },
+   "napis": {
+    "en": "In the working muscle: fat → CO₂ small, glucose → CO₂ large",
+    "pl": "W pracującym mięśniu: tłuszcz → CO₂ mało, glukoza → CO₂ dużo"
+   },
+   "s": 6
+  }
+ ]
+}

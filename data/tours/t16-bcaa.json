@@ -1,0 +1,80 @@
+{
+ "id": "t16-bcaa",
+ "topic": "1.6",
+ "organ": "muscle",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Protein is a minor fuel, about 3% of energy in endurance exercise.",
+    "pl": "Białko to paliwo poboczne: około 3% energii w wysiłku wytrzymałościowym."
+   },
+   "napis": {
+    "en": "Protein: about 3% of energy",
+    "pl": "Białko: około 3% energii"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Branched-chain amino acids are burned mainly in muscle, and more so when glycogen is low.",
+    "pl": "Aminokwasy rozgałęzione są spalane głównie w mięśniach, i to bardziej, gdy glikogenu jest mało."
+   },
+   "napis": {
+    "en": "Less glycogen, more amino acids burned",
+    "pl": "Mniej glikogenu, więcej spalanych aminokwasów"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Their nitrogen travels to the liver as alanine, and the liver turns it into new glucose.",
+    "pl": "Ich azot trafia do wątroby jako alanina, a wątroba robi z niej nową glukozę."
+   },
+   "napis": {
+    "en": "Nitrogen to the liver as alanine, then glucose",
+    "pl": "Azot do wątroby jako alanina, potem glukoza"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "So, protein matters little as a fuel.",
+    "pl": "Tak więc białko jako paliwo znaczy niewiele."
+   },
+   "napis": {
+    "en": "So: protein matters little as a fuel",
+    "pl": "Tak więc: białko jako paliwo znaczy niewiele"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "t54-supps",
+ "topic": "5.4",
+ "organ": "muscle",
+ "base": {
+  "intensity": 65
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Of the many products sold to athletes, the IOC consensus finds good evidence for only a few: caffeine, creatine, buffering agents and nitrate.",
+    "pl": "Z wielu produktów dla sportowców konsensus MKOl uznaje dobre dowody tylko dla kilku: kofeiny, kreatyny, buforów i azotanów."
+   },
+   "napis": {
+    "en": "Good evidence: caffeine, creatine, buffers, nitrate",
+    "pl": "Dobre dowody: kofeina, kreatyna, bufory, azotany"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Their pooled benefits are small, about 0.2 standard deviations against placebo.",
+    "pl": "Ich łączne korzyści są małe: około 0,2 odchylenia standardowego wobec placebo."
+   },
+   "napis": {
+    "en": "Pooled benefit: small, about 0.2 SD",
+    "pl": "Łączna korzyść: mała, około 0,2 SD"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Caffeine shortened endurance time trials by about 2%.",
+    "pl": "Kofeina skróciła czas prób wytrzymałościowych o około 2%."
+   },
+   "napis": {
+    "en": "Caffeine: time trials about 2% faster",
+    "pl": "Kofeina: próby czasowe o około 2% szybciej"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Nitrate showed no effect in well-trained endurance athletes, with a VO₂max of 65 or more.",
+    "pl": "Azotany nie działały u dobrze wytrenowanych sportowców wytrzymałościowych z VO₂max 65 i więcej."
+   },
+   "napis": {
+    "en": "Nitrate: no effect at VO₂max ≥65",
+    "pl": "Azotany: brak efektu przy VO₂max ≥65"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details[open]",
+   "tekst": {
+    "en": "Each has side effects. Try them in training first, and discuss them with a professional.",
+    "pl": "Każdy ma działania niepożądane. Najpierw wypróbuj je na treningu i omów ze specjalistą."
+   },
+   "napis": {
+    "en": "Try in training first; ask a professional",
+    "pl": "Najpierw na treningu; zapytaj specjalistę"
+   }
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "t23-glycogen-wall",
+ "topic": "2.3",
+ "organ": "muscle",
+ "base": {
+  "intensity": 75,
+  "gph": 0,
+  "glycogen": "low",
+  "time": 0
+ },
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Muscle glycogen during a hard effort, at 75% of VO₂max, with no food.",
+    "pl": "Glikogen mięśniowy w ciężkim wysiłku, na 75% VO₂max, bez jedzenia."
+   },
+   "napis": {
+    "en": "Muscle glycogen during a hard effort (75% VO₂max), no food",
+    "pl": "Glikogen mięśniowy w ciężkim wysiłku (75% VO₂max), bez jedzenia"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "time": 0,
+    "play": "wall"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Low stores at the start, so the wall comes early.",
+    "pl": "Niskie zapasy na starcie, więc ściana przychodzi wcześnie."
+   },
+   "napis": {
+    "en": "Low stores at the start: the wall comes early",
+    "pl": "Niskie zapasy na starcie: ściana przychodzi wcześnie"
+   }
+  },
+  {
+   "set": {
+    "glycogen": "normal",
+    "pane": "topic",
+    "time": 0,
+    "play": "wall"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Normal stores. The wall moves later.",
+    "pl": "Normalne zapasy. Ściana przesuwa się dalej."
+   },
+   "napis": {
+    "en": "Normal stores: the wall moves later",
+    "pl": "Normalne zapasy: ściana przesuwa się dalej"
+   }
+  },
+  {
+   "set": {
+    "glycogen": "loaded",
+    "pane": "topic",
+    "time": 0,
+    "play": "wall"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "After carbohydrate loading, later still. Loading raises muscle glycogen about 1.8 times.",
+    "pl": "Po ładowaniu węglowodanami jeszcze dalej. Ładowanie podnosi glikogen mięśniowy około 1,8 raza."
+   },
+   "napis": {
+    "en": "Loaded stores: later still",
+    "pl": "Po ładowaniu: jeszcze dalej"
+   }
+  },
+  {
+   "set": {
+    "gph": 60,
+    "pane": "topic",
+    "time": 0,
+    "play": "wall"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Loaded, and eating 60 g of carbohydrate per hour: later again. Food during exercise spares the liver, not the muscle, yet it still delays fatigue.",
+    "pl": "Po ładowaniu i z 60 g węglowodanów na godzinę: jeszcze dalej. Jedzenie w trakcie wysiłku oszczędza wątrobę, nie mięśnie, ale i tak opóźnia zmęczenie."
+   },
+   "napis": {
+    "en": "Loaded and eating 60 g/h: later again",
+    "pl": "Po ładowaniu i 60 g/h: jeszcze dalej"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Study by Bergström and colleagues, 1967: 59, 126 and 189 minutes after a low, mixed and high carbohydrate diet. In the sketch the times are shorter, because this pace is already at OBLA. The ratios are the same.",
+    "pl": "Badanie Bergströma i wsp. (1967): 59, 126 i 189 minut po diecie ubogiej, mieszanej i bogatej w węglowodany. W szkicu czasy są krótsze, bo to tempo jest już na poziomie OBLA. Proporcje są te same."
+   },
+   "napis": {
+    "en": "Bergström 1967: 59, 126 and 189 min after a low, mixed and high carbohydrate diet",
+    "pl": "Bergström 1967: 59, 126 i 189 min po diecie ubogiej, mieszanej i bogatej w węglowodany"
+   },
+   "s": 6
+  }
+ ]
+}

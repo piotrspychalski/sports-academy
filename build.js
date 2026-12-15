@@ -48,6 +48,8 @@ pub = must(pub, '</footer>', '<span class="xlink"><a href="https://piotrspychals
 // Wspólny pasek stron House of EBM z przełącznikiem PL/EN (kursy/src/publiczne/pasek.js, ten sam serwer: houseofebm.com)
 pub = must(pub, '<body>', '<body>\n<script src="/pasek.js" data-strona="sa" data-tryb="aplikacja"></script>', '<body> szkicu');
 fs.mkdirSync(path.join(R, 'dist'), { recursive: true });
+// Samouczki z narracją: dane w stronie + nagrania w dist/tours/ (tools/tours.js)
+const tours = require('./tools/tours.js').emit(R, pub, must); pub = tours.pub;
 fs.writeFileSync(path.join(R, 'dist/index.html'), pub);
 
 // 2. Studio nagrań
@@ -74,4 +76,4 @@ if (PASS) {
     fs.writeFileSync(path.join(R, dst), title ? lock(h, PASS, title, favicon) : h);   // kopia szkicu: publiczna treść, jawna
   }
 }
-console.log(`dist/index.html (Akademia) ${Math.round(pub.length / 1024)} KB · studio/index.html ${Math.round(studio.length / 1024)} KB · sekwencji slajdów: ${seqs.seqs.length}${PASS ? ' · studio online: dist/studio/ (zaszyfrowane)' : ''}`);
+console.log(`dist/index.html (Akademia) ${Math.round(pub.length / 1024)} KB · studio/index.html ${Math.round(studio.length / 1024)} KB · sekwencji slajdów: ${seqs.seqs.length} · samouczków: ${tours.count} (nagrań ${tours.audio})${PASS ? ' · studio online: dist/studio/ (zaszyfrowane)' : ''}`);
