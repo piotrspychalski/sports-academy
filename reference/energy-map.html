@@ -194,10 +194,12 @@ html[lang="pl"] #altOut { width: 10ch; }   /* „poz. morza” */
   .dock { z-index: 16; }
   .mobnav { display: flex; gap: 14px; margin-left: auto; }
   .mobnav .linkbtn { font: 600 12.5px var(--sans); }
-  .pane.settings { top: 0; bottom: auto; border-top: 0; border-bottom: 2px solid var(--ink); box-shadow: 0 6px 20px rgba(27,31,48,.12); transform: translateY(-105%); }
+  /* panele zaczynają się pod wspólnym paskiem House of EBM (bez paska, np. w studiu: od góry ekranu) */
+  .pane { --pane-top: calc(var(--pasek-h, 0px) + env(safe-area-inset-top, 0px)); }
+  .pane.settings { top: var(--pane-top); bottom: auto; border-top: 0; border-bottom: 2px solid var(--ink); box-shadow: 0 6px 20px rgba(27,31,48,.12); transform: translateY(calc(-105% - var(--pane-top))); }
   .pane.settings.open { transform: none; }
   /* Topic z lewej, Organ z prawej (jak kolumny na komputerze); pełna wysokość nad dokiem */
-  .pane.left, .pane.right { top: 0; bottom: calc(46px + env(safe-area-inset-bottom)); max-height: none; width: min(88vw, 440px); border-top: 0; }
+  .pane.left, .pane.right { top: var(--pane-top); bottom: calc(46px + env(safe-area-inset-bottom)); max-height: none; width: min(88vw, 440px); border-top: 0; }
   .pane.left { left: 0; right: auto; border-right: 2px solid var(--ink); box-shadow: 6px 0 20px rgba(27,31,48,.12); transform: translateX(-105%); }
   .pane.right { right: 0; left: auto; border-left: 2px solid var(--ink); box-shadow: -6px 0 20px rgba(27,31,48,.12); transform: translateX(105%); }
   .pane.left.open, .pane.right.open { transform: none; }
@@ -318,8 +320,8 @@ html.recording #tourBtn, html.recording #tourBar { display: none !important; }  
   </section>
   <section class="pane settings" id="paneSettings"><div class="sheethead"><span>Intake and athlete</span><button class="close" type="button" data-close aria-label="Close">×</button></div><div id="settingsSlot"></div></section>
 </div>
-<footer class="foot"><button type="button" class="linkbtn" id="srcOpen">Sources, and what is illustrative</button><span>Education, not medical advice.</span><span class="xlink">By the same author: <a href="https://piotrspychalski.pl/surgitome/?ref=sports-academy" target="_blank" rel="noopener">SURGITOME</a></span></footer>
-<dialog id="srcDlg" aria-labelledby="srcTitle"><div class="dlghead"><h2 id="srcTitle">Sources, and what is illustrative</h2><button type="button" class="close" id="srcClose" aria-label="Close">×</button></div><p>Schematic, not to scale. Curve shapes are illustrative; the model uses the sourced values listed here. The last item lists what has no source yet. VT1 and RCP are placed at LT1 and OBLA, and FTP at OBLA. Education, not medical advice.</p><p>Guided walkthroughs: the voice is an AI clone of the author's voice (ElevenLabs). The author wrote and checked every narration.</p><ul id="srcList"></ul><p class="xlink">By the same author: <a href="https://piotrspychalski.pl/surgitome/?ref=sports-academy" target="_blank" rel="noopener">SURGITOME</a>, an interactive 3D atlas of postoperative gastrointestinal anatomy for students and physicians.</p></dialog>
+<footer class="foot"><button type="button" class="linkbtn" id="srcOpen">Sources, and what is illustrative</button><span>Education, not medical advice.</span><span class="xlink">By the same author: <a href="https://houseofebm.com/surgitome/?ref=sports-academy" target="_blank" rel="noopener">SURGITOME</a></span></footer>
+<dialog id="srcDlg" aria-labelledby="srcTitle"><div class="dlghead"><h2 id="srcTitle">Sources, and what is illustrative</h2><button type="button" class="close" id="srcClose" aria-label="Close">×</button></div><p>Schematic, not to scale. Curve shapes are illustrative; the model uses the sourced values listed here. The last item lists what has no source yet. VT1 and RCP are placed at LT1 and OBLA, and FTP at OBLA. Education, not medical advice.</p><p>Guided walkthroughs: the voice is an AI clone of the author's voice (ElevenLabs). The author wrote and checked every narration.</p><ul id="srcList"></ul><p class="xlink">By the same author: <a href="https://houseofebm.com/surgitome/?ref=sports-academy" target="_blank" rel="noopener">SURGITOME</a>, an interactive 3D atlas of postoperative gastrointestinal anatomy for students and physicians.</p></dialog>
 <div id="tourSpot" aria-hidden="true"></div>
 <div id="tourBar" role="region" aria-label="Guided walkthrough" hidden><p id="tourCap" translate="no" aria-live="polite"></p><div class="tourrow"><button type="button" id="tourPrev" aria-label="Previous step">‹</button><button type="button" id="tourPlay" aria-label="Pause">❚❚</button><button type="button" id="tourNext" aria-label="Next step">›</button><span id="tourPos" translate="no"></span><button type="button" id="tourStop" aria-label="Close walkthrough">×</button></div></div>
 <nav class="dock" aria-label="Panels"><button type="button" data-open="paneTopic">Topic</button><button type="button" data-open="paneOrgan">Organ</button></nav><div id="scrim" data-close aria-hidden="true"></div>
