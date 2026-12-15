@@ -46,10 +46,14 @@ else:
   print('cisze (s):', ', '.join(f'{g[0]:.2f}' for g in sorted(gaps, reverse=True)[:n]))
 os.makedirs(out, exist_ok=True)
 bounds = [0] + cuts + [dur]
+TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse'
+if L == 'pl':   # multilingual_v2 nagrywa głośniej niż v4 (EN): cały temat do głośności EN (-23,6 LUFS) i bez krótkich trzasków w ciszy na końcu
+  lufs = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', subprocess.run([FF, '-hide_banner', '-i', src, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr)[-1])
+  TRIM = TRIM.replace('areverse,silenceremove=start_periods=1:', 'areverse,silenceremove=start_periods=1:start_duration=0.08:') + f',volume={-23.6 - lufs:.2f}dB'
 for i in range(n):
   a, b = bounds[i], bounds[i + 1]
   f = os.path.join(out, f'{i + 1}.{L}.mp3')
   subprocess.run([FF, '-hide_banner', '-loglevel', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', src,
-                  '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
+                  '-af', TRIM,
                   '-ac', '1', '-b:a', '96k', f], check=True)
   print(f'{i + 1}.{L}.mp3  {b - a:5.1f} s')
