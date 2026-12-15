@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.0] — 2026-12-16 (samouczki po polsku)
+
+### Dodane
+- Polska narracja w 19 samouczkach tematów (95 kroków). W wersji PL gra polski głos; wcześniej grał angielski z polskimi napisami.
+- `tools/tours_mowa_pl.json`: polski tekst do czytania (liczby słownie, skróty angielskie wymawiane po angielsku). Po zmianie polskiego tekstu w `data/tours` trzeba poprawić go też tam i nagrać krok od nowa.
+- Test: samouczek ma nagrania w danym języku dla wszystkich kroków albo dla żadnego.
+
 ## [0.17.0] — 2026-12-16 (samouczek ogólny)
 
 ### Dodane
