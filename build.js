@@ -46,7 +46,9 @@ pub = must(pub, '<header class="top">', '<h1 style="position:absolute;width:1px;
 // Stopka: dokumenty prawne serwisu houseofebm.com (po polsku)
 pub = must(pub, '</footer>', '<span class="xlink"><a href="https://piotrspychalski.pl/">Piotr Spychalski, MD, PhD</a> · <a href="https://houseofebm.com/">House of EBM</a> · <a href="https://houseofebm.com/prywatnosc/" hreflang="pl">Privacy policy (PL)</a> · <a href="https://houseofebm.com/regulamin/" hreflang="pl">Terms (PL)</a></span></footer>', '</footer> szkicu');
 // Wspólny pasek stron House of EBM z przełącznikiem PL/EN (kursy/src/publiczne/pasek.js, ten sam serwer: houseofebm.com)
-pub = must(pub, '<body>', '<body>\n<script src="/pasek.js" data-strona="sa" data-tryb="aplikacja"></script>', '<body> szkicu');
+pub = must(pub, '<body>', '<body>\n<script src="/pasek.js" data-strona="sa" data-tryb="aplikacja" data-naglowek="header.top" data-logo=".brand"></script>', '<body> szkicu');
+// Licznik odwiedzin: ten sam GoatCounter co houseofebm.com, skrypt z tej samej domeny (kursy/src/publiczne/gc.js); localhost się nie liczy
+pub = must(pub, '</head>', '<script data-goatcounter="https://houseofebm.goatcounter.com/count" async src="/gc.js"></script>\n</head>', '</head> dla licznika');
 fs.mkdirSync(path.join(R, 'dist'), { recursive: true });
 // Samouczki z narracją: dane w stronie + nagrania w dist/tours/ (tools/tours.js)
 const tours = require('./tools/tours.js').emit(R, pub, must); pub = tours.pub;

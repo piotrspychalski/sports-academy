@@ -166,6 +166,9 @@ html[lang="pl"] #altOut { width: 10ch; }   /* „poz. morza” */
   .ctl { gap: 7px; }
 }
 
+/* Nagłówek w jednym rzędzie ze wspólnym paskiem (pasek.js): siatka bez pierwszego wiersza */
+[data-pasek] body { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+
 /* ───── Telefon: mapa na cały ekran, panele jako arkusze ───── */
 @media (max-width: 899px), (pointer: coarse) and (max-height: 520px) {
   .controls { padding: 6px 14px; gap: 2px 14px; }
@@ -194,6 +197,7 @@ html[lang="pl"] #altOut { width: 10ch; }   /* „poz. morza” */
   .dock { z-index: 16; }
   .mobnav { display: flex; gap: 14px; margin-left: auto; }
   .mobnav .linkbtn { font: 600 12.5px var(--sans); }
+  [data-pasek] .mobnav { gap: 12px; padding-right: 4px; line-height: 1.15; text-align: center; }
   /* panele zaczynają się pod wspólnym paskiem House of EBM (bez paska, np. w studiu: od góry ekranu) */
   .pane { --pane-top: calc(var(--pasek-h, 0px) + env(safe-area-inset-top, 0px)); }
   .pane.settings { top: var(--pane-top); bottom: auto; border-top: 0; border-bottom: 2px solid var(--ink); box-shadow: 0 6px 20px rgba(27,31,48,.12); transform: translateY(calc(-105% - var(--pane-top))); }

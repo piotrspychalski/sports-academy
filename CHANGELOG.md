@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.16.3] — 2026-12-15 (samouczki na telefonie)
+## [0.16.4] — 2026-12-15 (samouczki na telefonie)
 
 ### Poprawione
 - Telefon: panel w samouczku wynika z celu kroku. Krok o suwaku albo odczytach nad mapą zamyka panel, który je zasłaniał; krok o wykresie otwiera panel tematu.
@@ -8,6 +8,14 @@
 - Ramka nie wchodzi pod wspólny pasek House of EBM ani pod pasek samouczka, a omawiany element przewija się nad pasek samouczka.
 - Wejście z linku `?tour=<id>&step=<n>`: ramka stoi na miejscu od razu, także gdy przeglądarka nie rysuje klatek (karta w tle, zrzuty do rolek).
 - Temat 1.1, krok 2: ramka obejmuje cały odczyt intensywności razem z % FTP.
+
+## [0.16.3] — 2026-12-15 (jeden pasek, licznik odwiedzin)
+
+### Zmienione
+- Nagłówek jest częścią wspólnego paska House of EBM: logo tylko raz, figura ma więcej miejsca. Na telefonie „Żywienie · zawodnik” i „Źródła” są w pasku.
+
+### Dodane
+- Licznik odwiedzin GoatCounter (bez cookies, ten sam co houseofebm.com), razem ze źródłem wejścia z innych stron House of EBM.
 
 ## [0.16.2] — 2026-12-15 (panele pod wspólnym paskiem, nowy adres SURGITOME)
 
