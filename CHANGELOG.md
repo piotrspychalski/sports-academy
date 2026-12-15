@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.2] — 2026-12-15 (panele pod wspólnym paskiem, nowy adres SURGITOME)
+
+### Poprawione
+- Telefon: wspólny pasek zakrywał nagłówek i przycisk × w panelach „Temat”, „Narząd” i w ustawieniach; panele zaczynają się teraz pod paskiem.
+
+### Zmienione
+- Linki „By the same author” prowadzą do https://houseofebm.com/surgitome/ (stary adres przekierowuje).
+
 ## [0.16.1] — 2026-12-15 (objawy AMS i HAPE rozdzielone)
 
 ### Poprawione
