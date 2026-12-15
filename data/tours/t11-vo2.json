@@ -31,7 +31,7 @@
     "intensity": 75
    },
    "focus": [
-    "#intSub"
+    "#intOut"
    ],
    "tekst": {
     "en": "The sketch sets intensity as a share of VO₂max. The slider also shows it as a share of FTP and of maximal heart rate.",
