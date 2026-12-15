@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.15.5] — 2026-12-15 (objawy AMS i HAPE rozdzielone)
+
+### Poprawione
+- Temat 4.2 (EN i PL): trzeszczenia nad płucami i szybki oddech opisane jako objawy HAPE, nie ciężkiej AMS. Przy HAPE zalecenie natychmiastowego zejścia. Dodane źródło: wytyczne WMS 2019 (streszczenie w Am Fam Physician).
+
 ## [0.15.4] — 2026-12-15 (PL dla legendy 4.1 i plakietki wysokości)
 
 ### Poprawione
