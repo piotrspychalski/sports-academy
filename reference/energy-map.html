@@ -22,7 +22,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
 body { background: var(--paper); color: var(--ink-2); font: 400 14px/1.5 var(--sans); overflow: hidden;
-  display: grid; grid-template-rows: auto auto auto minmax(0, 1fr) auto; height: 100vh; height: 100dvh; }
+  display: grid; grid-template-rows: auto auto auto minmax(0, 1fr) auto; height: calc(100vh - var(--pasek-h, 0px)); height: calc(100dvh - var(--pasek-h, 0px)); }   /* --pasek-h: wspólny pasek House of EBM (build.js) */
 button, input { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--blood); outline-offset: 2px; }
 
@@ -62,9 +62,6 @@ header h1 { font: 800 21px/1.15 var(--display); color: var(--ink); margin: 0; le
 .seg button { border: 0; background: none; padding: 1px 6px; cursor: pointer; font: 400 13px var(--sans); color: var(--ink-2); border-bottom: 2px solid transparent; white-space: nowrap; }
 .seg button[aria-pressed=true] { color: var(--ink); border-bottom-color: var(--ink); text-shadow: 0 0 .6px currentColor; }
 .num { width: 46px; border: 0; border-bottom: 1.5px solid var(--ink); background: none; font: 400 13px var(--mono); padding: 0 2px; }
-.top .lang { margin-left: auto; display: flex; gap: 2px; }
-.lang button { border: 1px solid var(--ink); background: none; color: var(--ink); font: 600 12px var(--sans); padding: 2px 7px; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 html[lang="pl"] #altOut { width: 10ch; }   /* „poz. morza” */
 .linkbtn { border: 0; background: none; padding: 0; cursor: pointer; font: 600 13px var(--sans); color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
@@ -197,7 +194,6 @@ html[lang="pl"] #altOut { width: 10ch; }   /* „poz. morza” */
   .dock { z-index: 16; }
   .mobnav { display: flex; gap: 14px; margin-left: auto; }
   .mobnav .linkbtn { font: 600 12.5px var(--sans); }
-  .top .lang { margin-left: 10px; }
   .pane.settings { top: 0; bottom: auto; border-top: 0; border-bottom: 2px solid var(--ink); box-shadow: 0 6px 20px rgba(27,31,48,.12); transform: translateY(-105%); }
   .pane.settings.open { transform: none; }
   /* Topic z lewej, Organ z prawej (jak kolumny na komputerze); pełna wysokość nad dokiem */
@@ -2147,7 +2143,7 @@ function tr(s) {
 }
 window.__tr = tr;
 // czego nie tłumaczyć: przełącznik, cytowania (autor, rok), klawisze, hasło marki
-const SKIP = 'script, style, kbd, .ref, .lang, .brand .tag, [translate="no"]';   // .tag: hasło marki „Sports made clear” zostaje po angielsku
+const SKIP = 'script, style, kbd, .ref, .brand .tag, [translate="no"]';   // .tag: hasło marki „Sports made clear” zostaje po angielsku
 const ATTRS = ['aria-label', 'title', 'placeholder', 'alt'];
 const orig = new WeakMap(), origA = new WeakMap();   // [tekst źródłowy EN, tekst wpisany tutaj] każdego węzła: inny tekst w węźle = nowy tekst z kodu mapy
 const skip = n => { const e = n.nodeType === 1 ? n : n.parentElement; return !e || !!e.closest(SKIP); };
@@ -2201,15 +2197,11 @@ function apply() {
   if (can) can.href = can.href.split('?')[0] + (new URLSearchParams(location.search).get('lang') === 'pl' && LANG === 'pl' ? '?lang=pl' : '');
   walk(document.body); mo.takeRecords();
   fitMap();
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === LANG)));
 }
-if (!FIXED) {   // przełącznik PL / EN w nagłówku (jak na houseofebm.com)
-  const box = document.createElement('span'); box.className = 'lang'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Language / Język');
-  box.innerHTML = '<button type="button" data-l="pl" lang="pl">PL</button><button type="button" data-l="en" lang="en">EN</button>';
-  document.querySelector('header.top').appendChild(box);
-  box.addEventListener('click', ev => {
-    const b = ev.target.closest('button'); if (!b || b.dataset.l === LANG) return;
-    LANG = b.dataset.l; memo.clear(); try { localStorage.setItem(KEY, LANG); } catch (e) { /* prywatne okno */ }
+if (!FIXED) {   // przełącznik PL / EN jest we wspólnym pasku nad nagłówkiem (houseofebm.com/pasek.js, wstawia go build.js)
+  document.addEventListener('pasek:jezyk', ev => {
+    ev.preventDefault(); if (ev.detail === LANG) return;
+    LANG = ev.detail; memo.clear(); try { localStorage.setItem(KEY, LANG); } catch (e) { /* prywatne okno */ }
     const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.set('lang', LANG); history.replaceState(null, '', u); }
     apply();
   });
