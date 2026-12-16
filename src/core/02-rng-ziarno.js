@@ -1,5 +1,5 @@
 // Deterministyczny PRNG (mulberry32): ziarno papieru, krawędzie zakreślacza, cząstki — identyczne w każdym nagraniu.
-// W rycinach nie używamy losowania z przeglądarki (test budowa.js to sprawdza).
+// Nie używamy losowania z przeglądarki (test budowa.js to sprawdza).
 function rng(seed) {
   let a = seed >>> 0;
   return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };

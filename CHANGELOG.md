@@ -1,5 +1,36 @@
 # Changelog
 
+## [0.18.1] — 2026-12-16 (poprawki po przeglądzie)
+
+### Poprawione
+- Samouczki: wejście z linku (`?tour=…&step=…`) gra po naciśnięciu ▶. Szybkie „Dalej” nie gubi kroków i nie uruchamia dwóch nagrań naraz. Pauza działa od razu po starcie i przy braku nagrania. Strzałki ←/→ zmieniają krok, nie temat.
+- Nagrania samouczków, te same, wycięte ponownie: po polsku przywrócone końcówki słów (95 kroków), po angielsku usunięte resztki słów na początku i przywrócone końcówki (31 kroków).
+- Samouczek ogólny po polsku: w krokach 5 i 10 nie jest już ucięta cicha końcówka zdania.
+- Polski tekst: 12 miejsc, które pokazywały angielski (m.in. dymek przy intensywności na wysokości, „day 21” w temacie 4.1), błędy sensu (m.in. „9× tyle co” zamiast „9× więcej niż”, odcięcie dopływu krwi zamiast „zatrzymania krążenia”) i ujednolicone słownictwo.
+- Wykresy i odczyty po polsku: same liczby mają przecinek dziesiętny („7,4” zamiast „7.4”).
+- Temat 2.2: podpis enzymów przy maltodekstrynie i sacharozie mieści się w rysunku.
+- Stopka: wersja angielska prowadzi do angielskiej polityki prywatności i regulaminu, polska do polskich (wcześniej obie do polskich).
+- Mapa na telefonie: trzy wiersze przy górze (wysokość, VO₂max, SpO₂) nie zachodzą na siebie. Wykres 4.4: napis „≥2%: performance falls” mieści się w ramce.
+- Slajdy t11, t15, t23, t31, t32, t42, t51, t53: ustawienia i etykiety zgadzają się z tym, co pokazuje szkic.
+- `tools/zbierz_teksty.py` przechodzi w każdym temacie także wysokość, dni, acetazolamid i skrajne intensywności.
+
+### Zmieniona treść (przyjęta przez Piotra 16.12)
+- 1.5 kreatyna: w długim wysiłku wyniki są niejednoznaczne (Forbes 2023), wcześniej „bez efektu, może gorzej”.
+- 2.3 „ściana”: 28% mężczyzn i 17% kobiet to odsetek wyraźnych zwolnień w końcówce maratonu (Smyth 2021), nie bezpośredni pomiar.
+- 3.2 progi: RCP to szybsze tempo niż maksymalny stan równowagi mleczanowej (około 11 i 57 min, Pallarés 2026).
+- 4.1: spadek SpO₂ zmierzono u osób wytrenowanych wytrzymałościowo, nie u „elity” (Wehrlin 2006).
+- 4.3 acetazolamid: działanie przez nerki opisane jako klasyczne wyjaśnienie, nie jedyne. Dodane źródło do „około 3 punktów” SpO₂ (Fulco 2006).
+- 4.4 dryf: objętość krwi w tych próbach nie spadła, więc jej ubytek nie jest jedyną przyczyną (Heaps 1994).
+- 5.4: brak wyraźnego efektu u dobrze wytrenowanych dotyczy azotanów, nie wszystkich suplementów (Senefeld 2020). Na wykresie „Bufory (głównie wodorowęglany)” zamiast „Wodorowęglany”.
+- Polityka prywatności i regulamin są też na dole okna „Źródła”, bo na telefonie stopka jest ukryta.
+- Opis strony dla wyszukiwarek: główne liczby mają podane źródła, a wartości ilustracyjne są oznaczone (wcześniej „każda liczba”).
+
+### Usunięte
+- Studio: log tekstu płótna, znak wodny DRAFT i parametr `?preview`, których nic już nie używało. W szkicu nieużywane stałe i styl, w słowniku PL dwa martwe hasła.
+
+### Zmienione
+- `docs/TECHNICAL.md`: nagrania samouczków w obu językach, odmiana głosu, skalowanie ramki studia, pełna lista testów.
+
 ## [0.18.0] — 2026-12-16 (samouczki po polsku)
 
 ### Dodane

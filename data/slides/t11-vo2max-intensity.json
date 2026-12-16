@@ -25,6 +25,7 @@
     },
     {
       "vo2max": 70,
+      "intensity": 67,
       "label": "Fitter athlete, same pace: smaller share",
       "pane": "organ"
     },

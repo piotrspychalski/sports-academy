@@ -53,7 +53,7 @@ function segTitle(ctx, el) {
   framePaper(ctx); toReel(ctx);
   const L = LAYOUTS.reel, lw = 460, lh = lw / LOGO_AR;
   if (_logo.complete && _logo.naturalWidth) ctx.drawImage(_logo, (L.W - lw) / 2, 70, lw, lh);
-  txt(ctx, reelTitle().label, L.L, 290, { font: font('mono', 600, 24), color: T.c.ink2, role: 'fig' });
+  txt(ctx, reelTitle().label, L.L, 290, { font: font('mono', 600, 24), color: T.c.ink2 });
   ctx.strokeStyle = T.c.ink; ctx.lineWidth = T.line; ctx.beginPath(); ctx.moveTo(L.L, 308); ctx.lineTo(L.R, 308); ctx.stroke();
   titleBlock(ctx, L.L, 390, 64, L.R - L.L, T.c.ink, Math.min(1, el / T.revealMs), REDUCE ? 1 : smooth((el - T.revealMs) / 600));
 }
@@ -70,13 +70,13 @@ function segMedia(ctx, el, m) {
     toReel(ctx);
     const fs = 54, n = wrapTitle(ctx, [reelTitle().title], font('display', 800, fs), L.R - L.L).length;
     titleBlock(ctx, L.L, L.H - 24 - (cap ? 40 : 0) - (n - 1) * Math.round(fs * 1.12), fs, L.R - L.L, T.c.paper, 1, 0);
-    if (cap) txt(ctx, cap, L.L, L.H - 14, { font: font('mono', 500, 24), color: T.c.paper, role: 'citation' });
+    if (cap) txt(ctx, cap, L.L, L.H - 14, { font: font('mono', 400, 24), color: T.c.paper });
   } else {
     framePaper(ctx); toReel(ctx);
     ctx.save(); ctx.beginPath(); ctx.rect(0, 0, L.W, 420); ctx.clip(); drawCover(ctx, m, sw, sh, 0, 0, L.W, 420); ctx.restore();
-    txt(ctx, reelTitle().label, L.L, 478, { font: font('mono', 600, 24), color: T.c.ink2, role: 'fig' });
+    txt(ctx, reelTitle().label, L.L, 478, { font: font('mono', 600, 24), color: T.c.ink2 });
     const yl = titleBlock(ctx, L.L, 545, 54, L.R - L.L, T.c.ink, 1, REDUCE ? 1 : smooth(el / 600));
-    if (cap) txt(ctx, cap, L.L, Math.min(L.H - 10, yl + 54), { font: font('mono', 500, 24), color: T.c.ink2, role: 'citation' });
+    if (cap) txt(ctx, cap, L.L, Math.min(L.H - 10, yl + 54), { font: font('mono', 400, 24), color: T.c.ink2 });
   }
 }
 
@@ -116,7 +116,6 @@ function rolkaDraw(ctx, now) {
   toCanvas(ctx);
   camCircle(ctx);
   if (STATE.safe && !ROLKA.rec) frameSafeZone(ctx);   // nakładka tylko w podglądzie, nigdy w pliku
-  return true;
 }
 
 // ── Sceny i slajdy
@@ -233,7 +232,7 @@ async function startRec() {
   if (!ROLKA.cap) {   // jedno kliknięcie: najpierw przechwycenie animacji (Chrome pyta o tę kartę), potem nagranie
     rolkaMsg('Chrome zapyta o udostępnienie — wybierz „Ta karta” i „Udostępnij”.');
     await startCapture();
-    if (!ROLKA.cap) return rolkaMsg('Bez przechwyconej animacji nie nagrywam (scena 4 byłaby pusta). Kliknij „Nagraj rolkę” i wybierz tę kartę.');
+    if (!ROLKA.cap) return rolkaMsg('Bez przechwyconej animacji nie nagrywam (scena animacji byłaby pusta). Kliknij „Nagraj rolkę” i wybierz tę kartę.');
   }
   if (ROLKA.rec || !$('rkCount').hidden) return;
   ROLKA.frozen = null; ROLKA.frozen = reelTitle();
@@ -334,7 +333,6 @@ function initRolka() {
   const fr = el('iframe', { id: 'skFrame', src: './sketch/energy-map.html', title: 'Animacja Akademii (szkic)' });
   const wrap = el('div', { id: 'skWrap' }); wrap.append(fr);
   $('stage').closest('.stage-wrap').before(wrap);
-  const seqs = SEQS;   // studio prywatne (online za hasłem): wszystkie sekwencje, szkice z dopiskiem DRAFT
   const radio = (name, val, label) => `<label><input type="radio" name="${name}" value="${val}"> ${label}</label>`;
   const panel = el('div', { id: 'rkPanel', class: 'rolka' });
   panel.innerHTML = `<b>ROLKA</b> · nagranie z kamerą <button type="button" id="rkHide" aria-label="Zwiń">–</button>
@@ -342,7 +340,7 @@ function initRolka() {
     <p><button type="button" id="rkRec" class="rk-rec">● Nagraj rolkę (N)</button></p>
     <p><button type="button" id="rkCapBtn"></button></p>
     <p>Kadr animacji: ${radio('rkFrame', 'full', FRAMES.full.label)}<br>${radio('rkFrame', 'reel', FRAMES.reel.label)}</p>
-    <p><label>Sekwencja slajdów <select id="rkSeq"><option value="">— bez sekwencji (ręcznie) —</option>${seqs.map(q => `<option value="${q.id}">${q.title}${q.status !== 'published' ? ' · DRAFT' : ''}</option>`).join('')}</select></label>
+    <p><label>Sekwencja slajdów <select id="rkSeq"><option value="">— bez sekwencji (ręcznie) —</option>${SEQS.map(q => `<option value="${q.id}">${q.title}${q.status !== 'published' ? ' · DRAFT' : ''}</option>`).join('')}</select></label>
        <span id="rkSlide"></span>${SEQS.length ? '' : '<br><i>Brak sekwencji — poproś Claude o slajdy (skill sketch-slides).</i>'}</p>
     <p><label>Tytuł rolki <input type="text" id="rkTitle" placeholder="puste = nazwa tematu" maxlength="70"></label></p>
     <p><button type="button" id="rkCamBtn"></button></p>

@@ -36,6 +36,7 @@
       "label": "Loaded and eating 60 g/h"
     },
     {
+      "time": 112,
       "label": "Muscle glycogen left",
       "pane": "organ"
     },

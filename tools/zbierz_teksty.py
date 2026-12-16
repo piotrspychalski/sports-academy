@@ -29,8 +29,13 @@ DRIVE = r"""async () => {
     for (const t of topics) {
       await go(g, t);
       document.querySelectorAll('#tMore details').forEach(d => d.open = true);
-      for (const p of [10, 40, 75, 95, 130]) for (const tm of [0, 300]) { await set('time', tm); await set('int', p); }
+      for (const p of [5, 10, 40, 75, 95, 130, 150]) for (const tm of [0, 300]) { await set('time', tm); await set('int', p); }
       await set('int', 65); await set('time', 0);
+      for (const alt of [2500, 5000]) for (const d of [0, 3, 21]) for (const a of ['0', '1']) {
+        await set('alt', alt); await set('days', d, 'change'); await seg('acz', a);
+        for (const p of [5, 30, 50, 65, 85, 98, 125]) await set('int', p);
+      }
+      await set('int', 65); await set('alt', 0); await set('days', 0, 'change'); await seg('acz', '0');
       for (const o of organs) { document.querySelector(`#map .organ[data-organ="${o}"]`).dispatchEvent(new MouseEvent('click', { bubbles: true })); await tick(); }
       await go(g, t);
     }

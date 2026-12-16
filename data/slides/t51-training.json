@@ -15,7 +15,8 @@
     {
       "vo2max": 70,
       "label": "Trained: VO₂max 70, same pace",
-      "pane": "topic"
+      "pane": "topic",
+      "intensity": 42
     },
     {
       "label": "Trained muscle",
@@ -24,7 +25,8 @@
     {
       "vo2max": 45,
       "label": "Before training",
-      "pane": "organ"
+      "pane": "organ",
+      "intensity": 65
     },
     {
       "open": [

@@ -95,7 +95,7 @@ function build(R, nav = '', favicon = '') {
   fs.writeFileSync(path.join(dir, 'energy-map.html'), withNav(html).replace('<head>', '<head>\n<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">'));
   const player = fs.readFileSync(path.join(R, 'src/studio-sketch.html'), 'utf8').replace('/*SEQS*/', () => 'const SEQS = ' + JSON.stringify(seqs) + ';');
   fs.writeFileSync(path.join(dir, 'index.html'), withNav(favicon ? player.replace('</title>', () => `</title>\n<link rel="icon" type="image/svg+xml" href="${favicon}">`) : player));
-  console.log(`studio/sketch/index.html (lokalnie) · sekwencji slajdów: ${seqs.length} (szkice: ?preview)`);
+  console.log(`studio/sketch/index.html (lokalnie) · sekwencji slajdów: ${seqs.length}`);
 }
 
 module.exports = { build, compile, sketchVocab, DEFAULTS };
