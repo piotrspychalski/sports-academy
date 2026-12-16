@@ -34,8 +34,8 @@
     "#chLegend"
    ],
    "tekst": {
-    "en": "Study by Ivy and colleagues, 1988: with carbohydrate straight after exercise, glycogen storage in the first 2 hours was 7.7. With carbohydrate 2 hours later it was 2.5, about a third.",
-    "pl": "Badanie Ivy'ego i wsp. (1988): z węglowodanami od razu po wysiłku odbudowa glikogenu w pierwszych 2 godzinach wyniosła 7,7. Z węglowodanami 2 godziny później 2,5, czyli około jednej trzeciej."
+    "en": "Study by Ivy and colleagues, 1988: in the first 2 hours, muscle stored glycogen about three times faster when carbohydrate came straight after exercise than when it was delayed by 2 hours.",
+    "pl": "Badanie Ivy'ego i wsp. (1988): w pierwszych 2 godzinach mięsień odbudowywał glikogen około 3 razy szybciej, gdy węglowodany podano od razu po wysiłku, niż gdy czekano z nimi 2 godziny."
    },
    "napis": {
     "en": "Ivy 1988: eat right away, glycogen refills about 3× faster in the first 2 h",
@@ -67,7 +67,7 @@
    "focus": "#tMore details[open]",
    "tekst": {
     "en": "Fructose or sucrose refills the liver faster than glucose alone.",
-    "pl": "Fruktoza lub sacharoza szybciej odbudowują wątrobę niż sama glukoza."
+    "pl": "Fruktoza lub sacharoza szybciej odbudowują glikogen w wątrobie niż sama glukoza."
    },
    "napis": {
     "en": "Liver: fructose or sucrose refill it faster",
