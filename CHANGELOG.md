@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.18.2] — 2026-12-16 (treść razem z nowymi nagraniami)
+
+### Zmieniona treść (przyjęta przez Piotra 16.12)
+- 2.2: do około 60 g/h wystarcza sama glukoza (Jeukendrup 2014); wcześniej „wchłania się w całości”.
+- 5.3: u wytrenowanych zawodników nie wykazano wyraźnej różnicy w spalaniu tłuszczu (Cano 2022), we wstępie i pod wykresem; wcześniej „różnica maleje”.
+- 4.4: próg 2% dotyczy niedoboru wody, nie samej utraty potu.
+
+### Samouczki
+- Nowy tekst i nagranie: 2.2 krok 6, 4.4 krok 2, 5.2 krok 2 i 5.3 krok 3 (PL i EN) oraz 1.2 krok 3, 3.1 krok 4, 5.2 krok 4 i 5.4 krok 2 (PL).
+
 ## [0.18.1] — 2026-12-16 (poprawki po przeglądzie)
 
 ### Poprawione

@@ -32,12 +32,12 @@
     "#chLegend"
    ],
    "tekst": {
-    "en": "Once sweat losses pass about 2% of body mass, heart rate and core temperature climb, stroke volume falls, and endurance shortens.",
-    "pl": "Gdy utrata potu przekroczy około 2% masy ciała, rośnie tętno i temperatura głęboka, spada objętość wyrzutowa, a wytrzymałość się skraca."
+    "en": "Once the water deficit passes about 2% of body mass, heart rate and core temperature climb, stroke volume falls, and endurance shortens.",
+    "pl": "Gdy niedobór wody przekroczy około 2% masy ciała, rośnie tętno i temperatura głęboka, spada objętość wyrzutowa, a wytrzymałość się skraca."
    },
    "napis": {
-    "en": "Above about 2% of body mass lost: endurance falls",
-    "pl": "Powyżej około 2% utraty masy ciała: wytrzymałość spada"
+    "en": "Water deficit above about 2% of body mass: endurance falls",
+    "pl": "Niedobór wody powyżej około 2% masy ciała: wytrzymałość spada"
    }
   },
   {
