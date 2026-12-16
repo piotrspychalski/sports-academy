@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.18.3] — 2026-12-16 (polski głos wyłączony)
+
+### Zmienione
+- Samouczki w wersji PL: polskie napisy i angielski głos, we wszystkich 20 samouczkach. Polskie nagrania zostają w `assets/tours`, ale nie trafiają na stronę. Włącza je z powrotem `GLOS` w `tools/tours.js`.
+
 ## [0.18.2] — 2026-12-16 (treść razem z nowymi nagraniami)
 
 ### Zmieniona treść (przyjęta przez Piotra 16.12)

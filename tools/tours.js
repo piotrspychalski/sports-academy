@@ -9,6 +9,9 @@
 // Użycie: node tools/tours.js   — sprawdza samouczki i nagrania
 const fs = require('fs'), path = require('path');
 const LANGS = ['en', 'pl'];
+// Języki głosu na stronie. Polski wyłączony decyzją Piotra z 16.12.2026: wersja PL ma polskie napisy i angielski głos.
+// Polskie nagrania zostają w assets/tours, ale nie trafiają do dist. Żeby je włączyć: ['en', 'pl'].
+const GLOS = ['en'];
 const SET_KEYS = new Set(['topic', 'organ', 'intensity', 'time', 'gph', 'comp', 'glycogen', 'altitude', 'days', 'acetazolamide', 'vo2max', 'mass', 'ftp', 'open', 'zoom', 'play', 'pane', 'sources']);
 
 function load(R) {
@@ -21,7 +24,7 @@ function compile(R) {
   const html = fs.readFileSync(path.join(R, 'reference/energy-map.html'), 'utf8');
   const nums = new Set([...html.matchAll(/\['(\w+)', '[^']+', \[([^\]]+)\]\]/g)].flatMap((m, gi) => m[2].match(/'(\w+)'/g).map((_, ti) => `${gi + 1}.${ti + 1}`)));
   const ids = new Set([...html.matchAll(/\bid="([\w-]+)"/g)].map(m => m[1]));
-  const E = [], tours = {}, audio = [], topics = new Set();
+  const E = [], tours = {}, nagrania = {}, audio = [], topics = new Set();
   for (const T of load(R)) {
     const at = `samouczek ${T._file}`, id = T._file.replace(/\.json$/, '');
     if (T.id !== id) E.push(`${at}: id musi zgadzać się z nazwą pliku`);
@@ -39,13 +42,14 @@ function compile(R) {
       for (const l of LANGS) {
         if (!k.tekst || !k.tekst[l] || !k.tekst[l].trim()) E.push(`${kat}: brak tekstu ${l}`);
         const f = `assets/tours/${id}/${i + 1}.${l}.mp3`;
-        if (fs.existsSync(path.join(R, f))) { (A[l] = A[l] || [])[i] = `tours/${id}/${i + 1}.${l}.mp3`; audio.push(f); }
+        if (fs.existsSync(path.join(R, f))) { (A[l] = A[l] || [])[i] = `tours/${id}/${i + 1}.${l}.mp3`; if (GLOS.includes(l)) audio.push(f); }
       }
     });
     const { _file, ...clean } = T;
-    tours[id] = { ...clean, audio: A };
+    nagrania[id] = A;   // wszystkie pliki z repo, także wyłączonych języków
+    tours[id] = { ...clean, audio: Object.fromEntries(GLOS.filter(l => A[l]).map(l => [l, A[l]])) };
   }
-  return { tours, audio, errors: E };
+  return { tours, nagrania, audio, errors: E };
 }
 
 // Do dist: dane w stronie i kopie nagrań (dist/tours/<id>/<n>.<lang>.mp3)
@@ -59,6 +63,6 @@ function emit(R, pub, must) {
 module.exports = { compile, emit, load };
 if (require.main === module) {
   const c = compile(path.join(__dirname, '..'));
-  for (const [id, T] of Object.entries(c.tours)) console.log(`${id}: ${T.start ? 'ogólny' : 'temat ' + T.topic}, kroków ${T.kroki.length}, nagrań en ${(T.audio.en || []).filter(Boolean).length} / pl ${(T.audio.pl || []).filter(Boolean).length}`);
+  for (const [id, T] of Object.entries(c.tours)) console.log(`${id}: ${T.start ? 'ogólny' : 'temat ' + T.topic}, kroków ${T.kroki.length}, nagrań en ${(c.nagrania[id].en || []).filter(Boolean).length} / pl ${(c.nagrania[id].pl || []).filter(Boolean).length} (głos na stronie: ${GLOS.join(', ')})`);
   if (c.errors.length) { console.error('- ' + c.errors.join('\n- ')); process.exit(1); }
 }
