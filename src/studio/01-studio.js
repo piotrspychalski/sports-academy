@@ -1,4 +1,4 @@
-// STUDIO NAGRAŃ — prywatny widok (studio/index.html lokalnie, online pod tajną ścieżką; nigdy linkowany ze strony publicznej).
+// STUDIO NAGRAŃ — prywatny widok (studio/index.html lokalnie, online zaszyfrowany hasłem; nigdy linkowany ze strony publicznej).
 // Od 0.10.0 nagrywa animację Akademii (szkic wzorcowy, reference/energy-map.html) osadzoną obok podglądu rolki 9:16.
 // Autor steruje szkicem na żywo (tematy, narządy, suwaki) albo sekwencją slajdów z data/slides; nagrywanie: 02-rolka.js.
 // Skróty: N — nagraj · 1–4 — podgląd scen · S — strefa bezpieczna Reels · F — pełny ekran · H — pomoc.

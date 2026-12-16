@@ -17,12 +17,12 @@
     {
       "intensity": 40,
       "label": "Easy pace",
-      "pane": "topic"
+      "pane": "organ"
     },
     {
       "intensity": 80,
       "label": "Hard pace",
-      "pane": "topic"
+      "pane": "organ"
     },
     {
       "open": [

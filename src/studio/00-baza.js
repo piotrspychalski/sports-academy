@@ -6,15 +6,12 @@ const store = {   // localStorage w try/catch — działa też bez pamięci prze
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* bez pamięci: tylko ta karta */ } },
 };
-const params = new URLSearchParams(location.search);
-const LOCAL = ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname);   // '' = file://
-const PREVIEW = LOCAL && params.has('preview');   // szkice sekwencji slajdów tylko lokalnie
 const STATE = { safe: false };                    // S — nakładka strefy bezpiecznej (tylko podgląd)
 const STUDIO_HOOK = { draw: null };               // 02-rolka.js: rysuje całą klatkę rolki
 
 function initStage() {
   const ctx = $('stage').getContext('2d');
-  const loop = now => { TEXT_LOG.length = 0; STUDIO_HOOK.draw?.(ctx, now); requestAnimationFrame(loop); };
+  const loop = now => { STUDIO_HOOK.draw?.(ctx, now); requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 }
 // Start: czekamy na kroje (maks. 2,5 s), żeby pierwsza klatka nie mrugnęła fontem zastępczym

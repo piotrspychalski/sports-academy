@@ -1,18 +1,17 @@
 // Nawigacja główna prywatnych widoków (Akademia, studio nagrań, slajdy) — tylko w buildach studia, nigdy na stronie publicznej.
-// Online: wszystkie widoki leżą pod tajną ścieżką (dist/<STUDIO_PATH>/…), Akademia to strona publiczna piętro wyżej.
+// Online: dist/studio/ (strony zaszyfrowane hasłem), Akademia to strona publiczna piętro wyżej.
 // Lokalnie (localhost / file://): studio/ i studio/sketch/; Akademia — wersja na żywo.
 // Pasek chowa się po 2 s bez ruchu myszy i znika całkiem w trakcie nagrywania (html.recording).
 (() => {
   if (window.top !== window) return;   // szkic w ramce studia slajdów: bez paska
   const LIVE = 'https://houseofebm.com/sports-academy/';
   const here = location.pathname, inSketch = /\/sketch\/[^/]*$/.test(here);
-  const base = inSketch ? '../' : './';                       // katalog studia rycin
+  const base = inSketch ? '../' : './';                       // katalog studia
   const local = ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname);
-  const keep = new URLSearchParams(location.search).has('preview') ? '?preview' : '';
   const items = [
-    ['academy', 'Akademia', local ? LIVE : base + '../', 'Strona publiczna: ryciny i animacje'],
-    ['studio', 'Studio nagrań', base + keep, 'Rolka z animacji Akademii: kamera, zdjęcie, slajdy (N)'],
-    ['slides', 'Slajdy', base + 'sketch/' + keep, 'Odtwarzacz sekwencji slajdów 16:9; nowe sekwencje: poproś Claude (skill sketch-slides)'],
+    ['academy', 'Akademia', local ? LIVE : base + '../', 'Strona publiczna: animacja'],
+    ['studio', 'Studio nagrań', base, 'Rolka z animacji Akademii: kamera, zdjęcie, slajdy (N)'],
+    ['slides', 'Slajdy', base + 'sketch/', 'Odtwarzacz sekwencji slajdów 16:9; nowe sekwencje: poproś Claude (skill sketch-slides)'],
   ];
   const cur = /energy-map\.html$/.test(here) ? 'academy' : inSketch ? 'slides' : 'studio';
   const css = `.vnav{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:70;display:flex;gap:2px;padding:3px;

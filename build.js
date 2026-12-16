@@ -27,7 +27,7 @@ let pub = read('reference/energy-map.html');
 pub = pub.replace(/<link rel="icon"[^>]*>\n?/g, '');   // własna ikona szkicu = ściśnięty logotyp
 pub = must(pub, '<a class="brand" href="../" aria-label="Sports Academy home"', '<a class="brand" href="https://houseofebm.com/" aria-label="House of EBM home"', 'logo szkicu (href="../")');   // logo prowadzi na stronę główną House of EBM
 const URL_PUB = 'https://houseofebm.com/sports-academy/';
-const OPIS = 'Interactive schematic figure on endurance-sport physiology: fuel, glycogen, thresholds, altitude and heat. Every number on screen is tied to a cited source. By Piotr Spychalski, MD, PhD (House of EBM).';
+const OPIS = 'Interactive schematic figure on endurance-sport physiology: fuel, glycogen, thresholds, altitude and heat. The main numbers are tied to cited sources, and illustrative values are marked. By Piotr Spychalski, MD, PhD (House of EBM).';
 pub = must(pub, /<title>[^<]*<\/title>/, () => `<title>Sports Academy · House of EBM</title>
 <meta name="description" content="${OPIS}">
 <link rel="canonical" href="${URL_PUB}">
@@ -43,8 +43,11 @@ pub = must(pub, /<title>[^<]*<\/title>/, () => `<title>Sports Academy · House o
 <link rel="icon" type="image/svg+xml" href="${favicon}">`, '<title> szkicu');
 // Jeden <h1> dla czytników ekranu i wyszukiwarek (wizualnie nagłówek to logo)
 pub = must(pub, '<header class="top">', '<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">Sports Academy: interactive figure on endurance-sport physiology</h1>\n<header class="top">', '<header class="top">');
-// Stopka: dokumenty prawne serwisu houseofebm.com (po polsku)
-pub = must(pub, '</footer>', '<span class="xlink"><a href="https://piotrspychalski.pl/">Piotr Spychalski, MD, PhD</a> · <a href="https://houseofebm.com/">House of EBM</a> · <a href="https://houseofebm.com/prywatnosc/" hreflang="pl">Privacy policy (PL)</a> · <a href="https://houseofebm.com/regulamin/" hreflang="pl">Terms (PL)</a></span></footer>', '</footer> szkicu');
+// Stopka: dokumenty prawne serwisu houseofebm.com w języku strony (EN albo PL; widoczną parę wybiera <html lang>)
+pub = must(pub, '</footer>', '<span class="xlink"><a href="https://piotrspychalski.pl/">Piotr Spychalski, MD, PhD</a> · <a href="https://houseofebm.com/">House of EBM</a> · <span class="l-en" translate="no"><a href="https://houseofebm.com/privacy/">Privacy policy</a> · <a href="https://houseofebm.com/terms/">Terms</a></span><span class="l-pl" translate="no"><a href="https://houseofebm.com/prywatnosc/" hreflang="pl">Polityka prywatności</a> · <a href="https://houseofebm.com/regulamin/" hreflang="pl">Regulamin</a></span></span></footer>', '</footer> szkicu');
+// Na telefonie stopka jest ukryta, więc te same dokumenty są też na dole okna Źródeł
+pub = must(pub, '</p></dialog>', '</p><p class="xlink"><span class="l-en" translate="no"><a href="https://houseofebm.com/privacy/">Privacy policy</a> · <a href="https://houseofebm.com/terms/">Terms</a></span><span class="l-pl" translate="no"><a href="https://houseofebm.com/prywatnosc/" hreflang="pl">Polityka prywatności</a> · <a href="https://houseofebm.com/regulamin/" hreflang="pl">Regulamin</a></span></p></dialog>', 'okno Źródeł: dokumenty');
+pub = must(pub, '</style>', 'html[lang="pl"] .l-en, html:not([lang="pl"]) .l-pl { display: none; }\n</style>', '</style> dla stopki');
 // Wspólny pasek stron House of EBM z przełącznikiem PL/EN (kursy/src/publiczne/pasek.js, ten sam serwer: houseofebm.com)
 pub = must(pub, '<body>', '<body>\n<script src="/pasek.js" data-strona="sa" data-tryb="aplikacja" data-naglowek="header.top" data-logo=".brand"></script>', '<body> szkicu');
 // Licznik odwiedzin: ten sam GoatCounter co houseofebm.com, skrypt z tej samej domeny (kursy/src/publiczne/gc.js); localhost się nie liczy

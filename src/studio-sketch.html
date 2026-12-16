@@ -16,9 +16,7 @@ html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
 #cover { position: absolute; inset: 0; background: var(--paper); opacity: 0; pointer-events: none; transition: opacity .5s ease; }
 #cover.on { opacity: 1; transition: none; }
 [hidden] { display: none !important; }
-#draft, #safe { position: absolute; inset: 0; pointer-events: none; }
-#draft { display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--blood); opacity: .14; transform: rotate(-20deg); }
-#draft b { font: 800 150px/1 var(--display); } #draft span { font: 600 34px var(--mono); }
+#safe { position: absolute; inset: 0; pointer-events: none; }
 #safe div { position: absolute; background: rgba(217, 192, 207, .55); }
 .hud { position: fixed; left: 12px; top: 12px; z-index: 50; max-width: 340px; background: rgba(242, 240, 241, .94); color: var(--ink);
   border: 1.5px solid var(--ink); padding: 10px 12px; font: 400 12px/1.6 var(--mono); }
@@ -27,19 +25,16 @@ html.hidecursor, html.hidecursor * { cursor: none !important; }
 </style>
 </head>
 <body>
-<div id="stage"><iframe id="sk" title="Master sketch" src="energy-map.html"></iframe><div id="draft" hidden><b>DRAFT</b><span>NOT FOR PUBLICATION</span></div><div id="safe" hidden></div><div id="cover"></div></div>
+<div id="stage"><iframe id="sk" title="Master sketch" src="energy-map.html"></iframe><div id="safe" hidden></div><div id="cover"></div></div>
 <div class="hud" id="hud" role="note"></div>
 <script>
 (() => {
 'use strict';
 /*SEQS*/
 const params = new URLSearchParams(location.search);
-const LOCAL = ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname);
-const PREVIEW = LOCAL && params.has('preview');
-const visible = SEQS;   // studio prywatne (online za hasłem): wszystkie sekwencje; szkic oznaczony tylko w HUD
-const CLEAN_MS = 1500;   // jak --clean-ms w studiu rycin: czysta klatka przed sekwencją
+const CLEAN_MS = 1500;   // czysta klatka przed sekwencją
 const $ = id => document.getElementById(id), root = document.documentElement;
-const seq = visible.find(q => q.id === params.get('seq')) || (visible.length === 1 ? visible[0] : null);
+const seq = SEQS.find(q => q.id === params.get('seq')) || (SEQS.length === 1 ? SEQS[0] : null);
 let idx = 0, ready = false, held = false, warnings = [], hudOn = true;
 const sk = $('sk'), stage = $('stage'), hud = $('hud');
 
@@ -56,12 +51,11 @@ function buildSafe() {
     .map(([a, b, c, d]) => `<div style="left:${P(a)};top:${P(b)};width:${P(c - a)};height:${P(d - b)}"></div>`).join('');
 }
 buildSafe();
-$('draft').hidden = true;   // bez znaku wodnego na obrazie — DRAFT tylko w HUD (nagrania)
 
 function renderHud() {
   if (!seq) {
-    const list = visible.map(q => `<a href="?seq=${q.id}${PREVIEW ? '&preview' : ''}">${q.id}</a> · ${q.title}${q.status !== 'published' ? ' · DRAFT' : ''}`).join('<br>');
-    hud.innerHTML = `<b>STUDIO · SLAJDY SZKICU</b> · nie linkować<br>${list || (SEQS.length ? 'Tylko szkice — dodaj ?preview (lokalnie).' : 'Brak sekwencji w data/slides/.')}`;
+    const list = SEQS.map(q => `<a href="?seq=${q.id}">${q.id}</a> · ${q.title}${q.status !== 'published' ? ' · DRAFT' : ''}`).join('<br>');
+    hud.innerHTML = `<b>STUDIO · SLAJDY SZKICU</b> · nie linkować<br>${list || 'Brak sekwencji w data/slides/.'}`;
     return;
   }
   const s = seq.slides[idx];

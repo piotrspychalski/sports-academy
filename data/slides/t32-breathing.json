@@ -12,13 +12,13 @@
       "pane": "organ"
     },
     {
-      "intensity": 80,
+      "intensity": 70,
       "label": "Past the first threshold",
       "pane": "organ"
     },
     {
       "intensity": 100,
-      "label": "Near VO₂max",
+      "label": "At VO₂max",
       "pane": "organ"
     },
     {
