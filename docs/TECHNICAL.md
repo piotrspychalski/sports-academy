@@ -38,6 +38,7 @@ pasek u dołu pokazuje tekst kroku, a głos czyta nagranie kroku. Pliki:
 - `data/tours/<id>.json` — `{id, topic, organ?, base, tween?, kroki: [{set, focus, tekst:{en,pl}, napis:{en,pl}, s?}]}`.
   `napis` (do 110 znaków, może mieć `{#sel}` = wartość na żywo) służy rolkom; `set.open` otwiera sekcje „więcej” (numery od 1).
 - `assets/tours/<id>/<n>.<lang>.mp3` — nagranie kroku w obu językach. Samouczek ma nagrania w danym języku dla wszystkich kroków albo dla żadnego (pilnuje test).
+  Na stronę trafiają tylko języki z `GLOS` w `tools/tours.js`: od 0.18.3 sam angielski, wersja PL ma polskie napisy i angielski głos.
 - `tools/tours.js` — walidacja i wpięcie do `dist` (wywołuje `build.js`); `tests/samouczki.js`.
 - `tools/tours_tts.py` — tekst do ElevenLabs (zapis fonetyczny skrótów, `<break>` między krokami);
   `tools/tours_tnij.py` — cięcie nagrania na kroki: z czasami słów Whispera (`<nagranie>.slowa.json`, skrypt `slowa.py`
