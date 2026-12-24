@@ -32,7 +32,7 @@ if (!execFileSync('git', ['ls-files', 'src/studio'], { cwd: R, encoding: 'utf8' 
 if (fs.existsSync(path.join(R, 'dist/studio'))) {
   for (const f of ['index.html', 'sketch/index.html']) {
     const h = fs.readFileSync(path.join(R, 'dist/studio', f), 'utf8');
-    if (/initStudio|ROLKA|const SEQS/.test(h) || !h.includes('crypto.subtle.decrypt')) errors.push(`dist/studio/${f}: studio nie jest zaszyfrowane`);
+    if (/initStudio\(|const ROLKA = \{|const SEQS = /.test(h) || !h.includes('crypto.subtle.decrypt')) errors.push(`dist/studio/${f}: studio nie jest zaszyfrowane`);
     if (!h.includes('noindex')) errors.push(`dist/studio/${f}: brak noindex`);
   }
 }

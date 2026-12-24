@@ -1,5 +1,13 @@
 # Changelog
 
+## [Nieopublikowane]
+
+### Zmieniona treść
+- 5.2, samouczek krok 2 (Ivy 1988): trzykrotna różnica w pierwszych 2 godzinach to jedzenie wobec braku jedzenia; samo opóźnienie o 2 godziny spowalnia odbudowę o około 45%. Wcześniej zdanie sugerowało, że trzykrotny efekt daje samo opóźnienie. Nowe nagranie EN.
+
+### Testy
+- budowa.js: test szyfrowania studia szuka dłuższych znaczników (`const ROLKA = {` itd.), których zaszyfrowany tekst nie może przypadkiem zawierać. Wcześniej samo słowo „ROLKA” raz dało fałszywy błąd w CI.
+
 ## [0.18.4] — 2026-12-24 (poprawki po audycie treści)
 
 ### Model
