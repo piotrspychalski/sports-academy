@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.18.4] — 2026-12-24 (poprawki po audycie treści)
+
+### Model
+- 2.3: pula glikogenu w pracujących włóknach dobrana tak, by bez jedzenia opróżniły się na końcu krzywej TTE (wcześniej ściana wypadała na krzywej, a przy umiarkowanym tempie pula spadała do minimum: 36 z 400 g). Na wykresie nowa linia „pracujące włókna”. Czasy TTE bez zmian poza ładowaniem glikogenu przy VO₂max 75.
+- 4.1: spadek SpO₂ podczas wysiłku dopasowany do pomiarów (Wehrlin 2006, Lundby 2004): większy u wytrenowanych na 0–3500 m.
+- Wysokość: od 4100 m VO₂max nie wraca w kolejnych dniach (Lundby 2006); wcześniej model oddawał ok. 10% straty.
+
+### Zmieniona treść
+- 1.5: kreatynina po kreatynie średnio o ok. 0,14 mg/dL (≈12 µmol/L); wcześniej 0,1.
+- Źródła: wzrost SpO₂ w spoczynku w pierwszych dniach na wysokości pochodzi z modelu, nie z pomiaru.
+
 ## [0.18.2] — 2026-12-16 (treść razem z nowymi nagraniami)
 
 ### Zmieniona treść (przyjęta przez Piotra 16.12)
