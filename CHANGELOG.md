@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.19.0] — 2026-12-29 (trzy nowe tematy)
+
+### Nowe tematy (z rozmowy ROLKI Z TWARZĄ, na polecenie Piotra z 29.12)
+- 4.5 Ciepło, zimno i VO₂max: upał i zimno, mechanizm, trenażer, szacunek zegarka.
+- 4.6 Jak organizm się chłodzi: promieniowanie, konwekcja, parowanie potu, wiatr i wentylator.
+- 4.7 Krzywa dysocjacji hemoglobiny: część płaska i stroma, pracujący mięsień, wysokość.
+- Każdy temat: wykres, źródła, wersja PL i EN, samouczek z nagraniem EN. Tematów jest teraz 22 (samouczek ogólny też to mówi).
+
+### Zmieniona treść
+- 5.2, samouczek krok 2 (Ivy 1988): trzykrotna różnica w pierwszych 2 godzinach to jedzenie wobec braku jedzenia; samo opóźnienie o 2 godziny spowalnia odbudowę o około 45%. Wcześniej zdanie sugerowało, że trzykrotny efekt daje samo opóźnienie. Nowe nagrania EN i PL.
+
+### Testy
+- budowa.js: test szyfrowania studia szuka dłuższych znaczników (`const ROLKA = {` itd.), których zaszyfrowany tekst nie może przypadkiem zawierać. Wcześniej samo słowo „ROLKA” raz dało fałszywy błąd w CI.
+- tours_glos.py: próg jasności -26,3 dB (było -26,0), nadal między nagraniami ocenionymi jako dobre i złe; 4.5 ma -26,04 i jest z jasnej wersji.
+
 ## [0.18.4] — 2026-12-24 (poprawki po audycie treści)
 
 ### Model

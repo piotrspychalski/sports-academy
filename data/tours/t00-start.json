@@ -81,10 +81,10 @@
   {
    "focus": "#topics",
    "tekst": {
-    "en": "There are 19 topics in five groups, from fuel to training and recovery. Each has a short text, a chart, and a voice walkthrough like this one.",
-    "pl": "Jest tu 19 tematów w pięciu grupach, od paliwa po trening i regenerację. Każdy ma krótki tekst, wykres i samouczek z głosem, taki jak ten."
+    "en": "There are 22 topics in five groups, from fuel to training and recovery. Each has a short text, a chart, and a voice walkthrough like this one.",
+    "pl": "Są tu 22 tematy w pięciu grupach, od paliwa po trening i regenerację. Każdy ma krótki tekst, wykres i samouczek z głosem, taki jak ten."
    },
-   "napis": { "en": "19 topics in five groups", "pl": "19 tematów w pięciu grupach" }
+   "napis": { "en": "22 topics in five groups", "pl": "22 tematy w pięciu grupach" }
   },
   {
    "set": { "organ": "liver", "pane": "organ" },

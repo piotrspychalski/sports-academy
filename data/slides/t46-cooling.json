@@ -1,0 +1,34 @@
+{
+  "id": "t46-cooling",
+  "title": "How the body cools itself",
+  "status": "draft",
+  "aspect": "9:16",
+  "tween": 1100,
+  "slides": [
+    {
+      "topic": "4.6",
+      "intensity": 60,
+      "time": 0,
+      "label": "How the body cools itself",
+      "pane": "topic"
+    },
+    {
+      "label": "In this organ",
+      "pane": "organ"
+    },
+    {
+      "open": [
+        1
+      ],
+      "label": "Ways to lose heat",
+      "pane": "topic"
+    },
+    {
+      "open": [
+        2
+      ],
+      "label": "Wind and the fan",
+      "pane": "topic"
+    }
+  ]
+}

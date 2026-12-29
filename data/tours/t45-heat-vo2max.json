@@ -1,0 +1,89 @@
+{
+ "id": "t45-heat-vo2max",
+ "topic": "4.5",
+ "organ": "blood",
+ "base": {},
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Your VO₂max is not the same in every temperature. When the body overheats, it falls. In the cold it stays the same.",
+    "pl": "VO₂max nie jest takie samo w każdej temperaturze. Gdy organizm się przegrzewa, spada. Na zimnie pozostaje bez zmian."
+   },
+   "napis": {
+    "en": "VO₂max falls when you overheat, not in the cold",
+    "pl": "VO₂max spada po przegrzaniu, a na zimnie nie"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "Study by Lorenzo and colleagues: 12 trained cyclists. In the heat, after warming up in hot water, VO₂max was 18% lower than in the cool. An ordinary warm room costs much less.",
+    "pl": "Badanie Lorenzo i wsp.: 12 wytrenowanych kolarzy. W upale, po rozgrzaniu w gorącej wodzie, VO₂max było o 18% niższe niż w chłodzie. Zwykły ciepły pokój kosztuje znacznie mniej."
+   },
+   "napis": {
+    "en": "Lorenzo 2010: VO₂max 18% lower in the heat, after warming in hot water",
+    "pl": "Lorenzo 2010: VO₂max o 18% niższe w upale, po rozgrzaniu w gorącej wodzie"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details:first-of-type",
+   "tekst": {
+    "en": "Why? The skin needs blood for cooling, and the muscles need it for work. The heart cannot keep up with both, so less oxygen reaches the muscles.",
+    "pl": "Dlaczego? Skóra potrzebuje krwi do chłodzenia, a mięśnie do pracy. Serce nie nadąża z jednym i drugim, więc do mięśni dociera mniej tlenu."
+   },
+   "napis": {
+    "en": "Skin and muscles compete for blood",
+    "pl": "Skóra i mięśnie konkurują o krew"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details:last-of-type",
+   "tekst": {
+    "en": "Something similar can happen on an indoor trainer without a fan. At the same perceived effort, 12 cyclists rode at 208 watts outdoors and only 163 indoors. Wind was one of the differences, but maybe not the only one.",
+    "pl": "Podobnie może być na trenażerze bez wentylatora. Przy tym samym odczuwanym wysiłku 12 kolarzy jechało na zewnątrz z mocą 208 watów, a w pomieszczeniu tylko 163. Wiatr był jedną z różnic, ale może nie jedyną."
+   },
+   "napis": {
+    "en": "Same effort: 208 W outdoors, 163 W indoors (Mieras 2014)",
+    "pl": "Ten sam wysiłek: 208 W na zewnątrz, 163 W w pomieszczeniu (Mieras 2014)"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details:last-of-type",
+   "tekst": {
+    "en": "And your watch only estimates VO₂max, mostly from heart rate and power. In the heat your heart beats faster, so the number can fall although your fitness has not changed.",
+    "pl": "A zegarek tylko szacuje VO₂max, głównie z tętna i mocy. W cieple serce bije szybciej, więc wynik może spaść, choć forma się nie zmieniła."
+   },
+   "napis": {
+    "en": "The watch estimates VO₂max; heat can lower the number",
+    "pl": "Zegarek szacuje VO₂max; ciepło może obniżyć wynik"
+   }
+  }
+ ]
+}

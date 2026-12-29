@@ -1,0 +1,97 @@
+{
+ "id": "t47-oxygen-curve",
+ "topic": "4.7",
+ "organ": "lungs",
+ "base": {},
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "Hemoglobin carries almost all the oxygen in your blood. How much it holds depends on the oxygen pressure, and this relationship is not a straight line.",
+    "pl": "Hemoglobina przenosi prawie cały tlen we krwi. To, ile go zwiąże, zależy od ciśnienia tlenu, a ta zależność nie jest linią prostą."
+   },
+   "napis": {
+    "en": "How much oxygen hemoglobin holds depends on pressure",
+    "pl": "Ile tlenu zwiąże hemoglobina, zależy od ciśnienia"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "At the top the curve is flat. When the pressure falls from 100 to 60 millimeters of mercury, saturation falls only from about 98% to 91%. Below that, the curve drops steeply.",
+    "pl": "U góry krzywa jest płaska. Gdy ciśnienie spada ze 100 do 60 milimetrów słupa rtęci, saturacja spada tylko z około 98% do 91%. Niżej krzywa opada stromo."
+   },
+   "napis": {
+    "en": "100 → 60 mmHg: saturation only 98 → 91%",
+    "pl": "100 → 60 mmHg: saturacja tylko 98 → 91%"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "The muscles use the steep part. Working muscle is warmer and more acidic, and this moves the curve to the right, so hemoglobin gives up oxygen more easily.",
+    "pl": "Z części stromej korzystają mięśnie. Pracujący mięsień jest cieplejszy i bardziej kwaśny, a to przesuwa krzywą w prawo, więc hemoglobina łatwiej oddaje tlen."
+   },
+   "napis": {
+    "en": "Warm, acidic muscle: hemoglobin gives up oxygen more easily",
+    "pl": "Ciepły, kwaśny mięsień: hemoglobina łatwiej oddaje tlen"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "altitude": 2000
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "At moderate altitude you stay near the flat part, so at rest saturation falls little. But VO₂max already falls, by about 6% per 1000 m.",
+    "pl": "Na umiarkowanej wysokości jesteś blisko płaskiej części, więc w spoczynku saturacja spada niewiele. Ale VO₂max już się zmniejsza, o około 6% na 1000 m."
+   },
+   "napis": {
+    "en": "Moderate altitude: saturation falls little, VO₂max already falls",
+    "pl": "Umiarkowana wysokość: saturacja spada mało, VO₂max już tak"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2,
+    "altitude": 0
+   },
+   "focus": "#tMore details:last-of-type",
+   "tekst": {
+    "en": "Very high you are on the steep part. At 8400 m on Everest, the mean oxygen pressure in the blood of four climbers was only about 25 millimeters of mercury.",
+    "pl": "Bardzo wysoko jesteś na części stromej. Na 8400 m na Evereście średnie ciśnienie tlenu we krwi czterech wspinaczy wynosiło tylko około 25 milimetrów słupa rtęci."
+   },
+   "napis": {
+    "en": "Everest, 8400 m: about 25 mmHg (Grocott 2009)",
+    "pl": "Everest, 8400 m: około 25 mmHg (Grocott 2009)"
+   }
+  }
+ ]
+}

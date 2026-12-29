@@ -1,0 +1,34 @@
+{
+  "id": "t47-oxygen-curve",
+  "title": "Oxygen–haemoglobin curve",
+  "status": "draft",
+  "aspect": "9:16",
+  "tween": 1100,
+  "slides": [
+    {
+      "topic": "4.7",
+      "intensity": 60,
+      "time": 0,
+      "label": "Oxygen–haemoglobin curve",
+      "pane": "topic"
+    },
+    {
+      "label": "In this organ",
+      "pane": "organ"
+    },
+    {
+      "open": [
+        1
+      ],
+      "label": "Reading the curve",
+      "pane": "topic"
+    },
+    {
+      "open": [
+        2
+      ],
+      "label": "The curve and altitude",
+      "pane": "topic"
+    }
+  ]
+}
