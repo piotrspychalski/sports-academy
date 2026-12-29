@@ -1,0 +1,89 @@
+{
+ "id": "t46-cooling",
+ "topic": "4.6",
+ "organ": "blood",
+ "base": {},
+ "tween": 1100,
+ "kroki": [
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#tTitle",
+    "#tLead"
+   ],
+   "tekst": {
+    "en": "When you ride at 200 watts, your body makes about 750 watts of heat. Without cooling you would warm up by 1 degree in about 6 minutes.",
+    "pl": "Gdy jedziesz z mocą 200 watów, organizm wytwarza około 750 watów ciepła. Bez chłodzenia temperatura ciała rosłaby o 1 stopień w około 6 minut."
+   },
+   "napis": {
+    "en": "200 W on the pedals: about 750 W of heat",
+    "pl": "200 W na pedałach: około 750 W ciepła"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details:first-of-type",
+   "tekst": {
+    "en": "Blood carries this heat to the skin. From there it leaves in three ways: by radiation, by convection, that is with moving air, and by evaporation of sweat.",
+    "pl": "Krew przenosi to ciepło do skóry. Stamtąd ucieka trzema drogami: przez promieniowanie, konwekcję, czyli z poruszającym się powietrzem, i parowanie potu."
+   },
+   "napis": {
+    "en": "Three ways out: radiation, convection, evaporation",
+    "pl": "Trzy drogi: promieniowanie, konwekcja, parowanie"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 1
+   },
+   "focus": "#tMore details:first-of-type",
+   "tekst": {
+    "en": "In hard exercise evaporation does most of the work. A liter of sweat can remove about 580 kilocalories, but only if it evaporates. Sweat that drips to the floor cools very little.",
+    "pl": "W ciężkim wysiłku najwięcej daje parowanie. Litr potu może odebrać około 580 kilokalorii, ale tylko wtedy, gdy wyparuje. Pot, który kapie na podłogę, prawie nie chłodzi."
+   },
+   "napis": {
+    "en": "1 liter of sweat: about 580 kcal, if it evaporates",
+    "pl": "1 litr potu: około 580 kcal, jeśli wyparuje"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic"
+   },
+   "focus": [
+    "#chTitle",
+    "#chart",
+    "#chLegend"
+   ],
+   "tekst": {
+    "en": "That is why wind matters. Study by Otani and colleagues, 8 men cycling at 30 degrees: without wind they lasted 41 minutes, with wind of 30 kilometers per hour, 90 minutes.",
+    "pl": "Dlatego wiatr ma znaczenie. Badanie Otaniego i wsp., 8 mężczyzn na rowerze w 30 stopniach: bez wiatru wytrzymali 41 minut, a przy wietrze 30 kilometrów na godzinę 90 minut."
+   },
+   "napis": {
+    "en": "Otani 2018, 30 °C: 41 min without wind, 90 min at 30 km/h",
+    "pl": "Otani 2018, 30 °C: 41 min bez wiatru, 90 min przy 30 km/h"
+   }
+  },
+  {
+   "set": {
+    "pane": "topic",
+    "open": 2
+   },
+   "focus": "#tMore details:last-of-type",
+   "tekst": {
+    "en": "So, on an indoor trainer use a strong fan. And on a mountain, put on a dry layer when you stop: sweat and wind keep cooling you when the muscles no longer make much heat.",
+    "pl": "Tak więc na trenażerze używaj mocnego wentylatora. A w górach po zatrzymaniu załóż suchą warstwę: pot i wiatr chłodzą dalej, gdy mięśnie nie wytwarzają już dużo ciepła."
+   },
+   "napis": {
+    "en": "Indoors: a strong fan. On a mountain stop: a dry layer",
+    "pl": "W domu: mocny wentylator. Na postoju w górach: sucha warstwa"
+   }
+  }
+ ]
+}
