@@ -5,7 +5,8 @@
 #         python3 -I tools/tours_glos.py                    → sprawdza assets/tours (kod 1, gdy temat ma ciemną wersję)
 import glob, os, re, shutil, subprocess, sys
 FF = shutil.which('ffmpeg') or os.path.expanduser('~/.local/bin/ffmpeg')
-PROG = -26.0  # ocenione dobre: od -25,2 dB w górę; ocenione złe: od -26,8 dB w dół
+PROG = -26.3  # ocenione dobre: od -25,2 dB w górę; ocenione złe: od -26,8 dB w dół
+# 29.12.2026: z -26,0 na -26,3. Temat 4.5 ma -26,04, a pochodzi z nagrania ocenionego jako jasne (sprawdz_glos.py: -19,6 dB, 125 Hz; sam fragment 128 Hz, jego ciemna wersja 108 Hz)
 def pasmo(pliki, a, b):
   we = [x for p in pliki for x in ('-i', p)]
   f = f'{"".join(f"[{i}:a]" for i in range(len(pliki)))}concat=n={len(pliki)}:v=0:a=1,' + f'highpass=f={a},' * 3 + f'lowpass=f={b},' * 3 + 'volumedetect'
